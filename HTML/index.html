@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hobby Hive | Discover Your Passion</title>
+    <link rel="stylesheet" href="../CSS/home.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navBar">
+      <div class="navContainer">
+        <div class="logo">
+          <a href="index.html">
+            <i class="fas fa-hive"></i>
+            <span>Hobby Hive</span>
+          </a>
+        </div>
+
+        <div class="navLinks" id="navLinks">
+          <a href="index.html" class="active">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="categories.html">Categories</a>
+          <a href="community.html">Community</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">About</a>
+
+          <!-- Mobile Auth Buttons (Hidden on desktop/tablet) -->
+          <div class="mobileAuthButtons" id="mobileAuthButtons">
+            <a href="login.html" class="btnSecondary btnMobileAuth">Login</a>
+            <a href="signup.html" class="btnPrimary btnMobileAuth">Sign Up</a>
+          </div>
+        </div>
+
+        <div class="navActions">
+          <a href="login.html" class="btnSecondary desktopAuth">Login</a>
+          <a href="signup.html" class="btnPrimary desktopAuth">Sign Up</a>
+          <button class="menuToggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="heroSection">
+      <div class="heroContent">
+        <h1 class="heroTitle">Discover Your Next Passion</h1>
+        <p class="heroText">
+          Join thousands exploring crafts, DIY projects, games, music,
+          photography, travel and more in our buzzing community.
+        </p>
+        <div class="heroButtons">
+          <a href="explore.html" class="btnPrimary btnLarge">Explore Hobbies</a>
+          <a href="signup.html" class="btnSecondary btnLarge">Join Community</a>
+        </div>
+      </div>
+      <div class="heroImage">
+        <img
+          src="https://www.meritain.com/wp-content/uploads/2020/10/Freepix_Man-and-woman-outside-with-hobbies-1.jpg"
+          alt="People enjoying hobbies"
+        />
+      </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">Browse by Category</h2>
+        <p class="sectionSubtitle">Find hobbies that match your interests</p>
+
+        <div class="categoryGrid">
+          <a href="craft.html" class="categoryCard">
+            <div class="categoryIcon">
+              <i class="fas fa-paint-brush"></i>
+            </div>
+            <h3>Crafts</h3>
+            <p>Painting, pottery, knitting and more</p>
+          </a>
+
+          <a href="diy.html" class="categoryCard">
+            <div class="categoryIcon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3>DIY</h3>
+            <p>Home projects, repairs, and creations</p>
+          </a>
+
+          <a href="games.html" class="categoryCard">
+            <div class="categoryIcon">
+              <i class="fas fa-gamepad"></i>
+            </div>
+            <h3>Games</h3>
+            <p>Board games, video games, puzzles</p>
+          </a>
+
+          <a href="music.html" class="categoryCard">
+            <div class="categoryIcon">
+              <i class="fas fa-music"></i>
+            </div>
+            <h3>Music</h3>
+            <p>Instruments, singing, production</p>
+          </a>
+
+          <a href="photography.html" class="categoryCard">
+            <div class="categoryIcon">
+              <i class="fas fa-camera"></i>
+            </div>
+            <h3>Photography</h3>
+            <p>Digital, film, editing techniques</p>
+          </a>
+
+          <a href="travel.html" class="categoryCard">
+            <div class="categoryIcon">
+              <i class="fas fa-plane"></i>
+            </div>
+            <h3>Travel</h3>
+            <p>Destinations, planning, adventures</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section howItWorks">
+      <div class="container">
+        <h2 class="sectionTitle">How Hobby Hive Works</h2>
+        <p class="sectionSubtitle">
+          Start your hobby journey in just a few simple steps
+        </p>
+
+        <div class="stepsContainer">
+          <div class="stepLine"></div>
+
+          <div class="stepCard">
+            <div class="stepNumber">
+              <span>1</span>
+            </div>
+            <div class="stepIcon">
+              <i class="fas fa-search"></i>
+            </div>
+            <h3>Discover Hobbies</h3>
+            <p>
+              Browse through our curated categories or use our search to find
+              hobbies that match your interests and skill level.
+            </p>
+          </div>
+
+          <div class="stepCard">
+            <div class="stepNumber">
+              <span>2</span>
+            </div>
+            <div class="stepIcon">
+              <i class="fas fa-book-open"></i>
+            </div>
+            <h3>Learn & Explore</h3>
+            <p>
+              Access detailed guides, tutorials, and materials lists for each
+              hobby. Learn at your own pace with step-by-step instructions.
+            </p>
+          </div>
+
+          <div class="stepCard">
+            <div class="stepNumber">
+              <span>3</span>
+            </div>
+            <div class="stepIcon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Join Community</h3>
+            <p>
+              Connect with fellow hobbyists, share your progress, ask questions,
+              and participate in workshops and events.
+            </p>
+          </div>
+
+          <div class="stepCard">
+            <div class="stepNumber">
+              <span>4</span>
+            </div>
+            <div class="stepIcon">
+              <i class="fas fa-trophy"></i>
+            </div>
+            <h3>Track Progress</h3>
+            <p>
+              Save your favorite hobbies, mark completed projects, and earn
+              achievement badges as you master new skills.
+            </p>
+          </div>
+        </div>
+
+        <div class="centerBtn">
+          <a href="signup.html" class="btnPrimary">Get Started Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Hobbies -->
+    <section class="section bgLight">
+      <div class="container">
+        <h2 class="sectionTitle">Popular This Week</h2>
+        <p class="sectionSubtitle">Trending hobbies in our community</p>
+
+        <div class="hobbyGrid">
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Pottery"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Crafts</span>
+              <h3>Pottery Making</h3>
+              <p>Learn wheel throwing and hand-building techniques</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 1.2k learners</span>
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <a href="pottery-making.html" class="btnSmall">View Details</a>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Gardening"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">DIY</span>
+              <h3>Urban Gardening</h3>
+              <p>Grow your own food in small spaces</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 850 learners</span>
+                <span class="difficulty medium">Intermediate</span>
+              </div>
+              <a href="urban-gardening.html" class="btnSmall">View Details</a>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Gaming"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Games</span>
+              <h3>Tabletop RPGs</h3>
+              <p>Create adventures with friends</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 2.1k learners</span>
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <a href="tabletop-rpgs.html" class="btnSmall">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Highlights -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">Community Highlights</h2>
+        <p class="sectionSubtitle">See what our members are sharing</p>
+
+        <div class="communityGrid">
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://cdn.pixabay.com/photo/2013/11/02/03/19/girl-204327_1280.jpg"
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Dibanshi</h4>
+                <span>2 days ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <p>
+                Just completed my first pottery project! The community tutorials
+                were super helpful.
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://images.pexels.com/photos/6693559/pexels-photo-6693559.jpeg"
+                  alt="Pottery project"
+                />
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 42</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 8
+              </button>
+            </div>
+          </div>
+
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://images.unsplash.com/photo-1537314258490-7f581ad90fd4?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YW1lcmljYW4lMjBib3l8ZW58MHx8MHx8fDA%3D"
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Siddharth</h4>
+                <span>5 days ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <p>
+                Hosting a beginner's photography workshop this Saturday! Join if
+                you want to learn basics.
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://images.pexels.com/photos/12165822/pexels-photo-12165822.jpeg"
+                  alt="photography"
+                />
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 67</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 15
+              </button>
+            </div>
+          </div>
+
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1665663927708-e3287b105c44?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8YW1lcmljYW4lMjB3b21hbnxlbnwwfHwwfHx8MA%3D%3D"
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Riyana</h4>
+                <span>1 week ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <p>
+                My DIY bookshelf project is complete! Used reclaimed wood and
+                saved $200.
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://images.pexels.com/photos/7692816/pexels-photo-7692816.jpeg"
+                  alt="DIY bookshelf"
+                />
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 89</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 22
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="centerBtn">
+          <a href="community.html" class="btnPrimary"
+            >View All Community Posts</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS SECTION - SECTION BREAKER ===== -->
+    <section class="section testimonialsSection">
+      <div class="container">
+        <div class="sectionBreaker">
+          <span class="breakerIcon">
+            <i class="fas fa-quote-right"></i>
+          </span>
+          <span class="breakerText">Community Voices</span>
+        </div>
+
+        <h2 class="sectionTitle">What Our Community Says</h2>
+        <p class="sectionSubtitle">
+          Real stories from real hobbyists who found their passion with Hobby
+          Hive
+        </p>
+
+        <div class="testimonialsGrid">
+          <div class="testimonialCard">
+            <div class="testimonialRating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <div class="testimonialContent">
+              <p>
+                "I never thought I could learn pottery at 45, but Hobby Hive
+                made it possible. The step-by-step guides and supportive
+                community gave me the confidence to try something new. Now I'm
+                selling my pieces at local markets!"
+              </p>
+            </div>
+            <div class="testimonialAuthor">
+              <div class="authorAvatar">
+                <img
+                  src="https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                  alt="Priyanka Ray"
+                />
+              </div>
+              <div class="authorInfo">
+                <h4>Priyanka Ray</h4>
+                <span>Pottery Enthusiast</span>
+                <span class="memberSince">Member since 2023</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonialCard featured">
+            <div class="testimonialBadge">
+              <i class="fas fa-crown"></i> Top Contributor
+            </div>
+            <div class="testimonialRating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <div class="testimonialContent">
+              <p>
+                "As someone with anxiety, joining a community was intimidating.
+                But Hobby Hive's welcoming environment made all the difference.
+                I've made genuine friends through our weekly photography
+                challenges, and my skills have improved tremendously."
+              </p>
+            </div>
+            <div class="testimonialAuthor">
+              <div class="authorAvatar">
+                <img
+                  src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                  alt="Munna Michael"
+                />
+              </div>
+              <div class="authorInfo">
+                <h4>Munna Michael</h4>
+                <span>Photography Mentor</span>
+                <span class="memberSince">Member since 2022</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonialCard">
+            <div class="testimonialRating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <div class="testimonialContent">
+              <p>
+                "I joined Hobby Hive looking for a creative outlet during my
+                maternity leave. The DIY section has so many budget-friendly
+                projects! My home is now filled with handmade decorations, and
+                I've started an Etsy shop."
+              </p>
+            </div>
+            <div class="testimonialAuthor">
+              <div class="authorAvatar">
+                <img
+                  src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                  alt="Priya Patel"
+                />
+              </div>
+              <div class="authorInfo">
+                <h4>Priya Patel</h4>
+                <span>DIY Creator</span>
+                <span class="memberSince">Member since 2023</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonialStats">
+          <div class="statItem">
+            <div class="statValue">4.9<span class="statDecimal">/5</span></div>
+            <div class="statLabel">Community Rating</div>
+            <div class="statStars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+          <div class="statDivider"></div>
+          <div class="statItem">
+            <div class="statValue">2,500+</div>
+            <div class="statLabel">Success Stories</div>
+            <div class="statLabelSmall">shared by our members</div>
+          </div>
+          <div class="statDivider"></div>
+          <div class="statItem">
+            <div class="statValue">95%</div>
+            <div class="statLabel">Would Recommend</div>
+            <div class="statLabelSmall">to friends and family</div>
+          </div>
+        </div>
+
+        <div class="centerBtn">
+          <a href="login.html" class="btnPrimary">Share Your Story</a>
+          <a href="blog-article.html" class="btnSecondary">Read More Stories</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Preview -->
+    <section class="section bgLight">
+      <div class="container">
+        <h2 class="sectionTitle">Latest from Our Blog</h2>
+        <p class="sectionSubtitle">Tips, stories, and inspiration</p>
+
+        <div class="blogGrid">
+          <div class="blogCard">
+            <div class="blogImage">
+              <img
+                src="https://images.pexels.com/photos/6591328/pexels-photo-6591328.jpeg"
+                alt="Hobby benefits"
+              />
+            </div>
+            <div class="blogContent">
+              <span class="blogDate">May 15, 2023</span>
+              <h3>How Hobbies Improve Mental Health</h3>
+              <p>
+                Discover the science behind why hobbies make us happier and more
+                productive.
+              </p>
+              <a href="blog-article.html" class="readMore"
+                >Read More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="blogCard">
+            <div class="blogImage">
+              <img
+                src="https://images.unsplash.com/photo-1536922246289-88c42f957773?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Getting started"
+              />
+            </div>
+            <div class="blogContent">
+              <span class="blogDate">May 10, 2023</span>
+              <h3>5 Hobbies You Can Start for Under $50</h3>
+              <p>Beginner-friendly hobbies that won't break the bank.</p>
+              <a href="blog-article.html" class="readMore"
+                >Read More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="blogCard">
+            <div class="blogImage">
+              <img
+                src="https://images.pexels.com/photos/6969681/pexels-photo-6969681.jpeg"
+                alt="Community"
+              />
+            </div>
+            <div class="blogContent">
+              <span class="blogDate">May 5, 2023</span>
+              <h3>Building Connections Through Shared Interests</h3>
+              <p>How hobby communities create meaningful friendships.</p>
+              <a href="blog-article.html" class="readMore"
+                >Read More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="centerBtn">
+          <a href="blog.html" class="btnSecondary">View All Blog Posts</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section ctaSection">
+      <div class="container">
+        <div class="ctaContent">
+          <h2>Ready to Start Your Hobby Journey?</h2>
+          <p>
+            Join our community of passionate hobbyists today. It's free and
+            always will be.
+          </p>
+          <div class="ctaButtons">
+            <a href="signup.html" class="btnPrimary btnLarge">Sign Up Free</a>
+            <a href="explore.html" class="btnSecondary btnLarge"
+              >Browse Hobbies</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footerGrid">
+          <div class="footerCol">
+            <div class="footerLogo">
+              <i class="fas fa-hive"></i>
+              <span>Hobby Hive</span>
+            </div>
+            <p>
+              Discover, learn, and share your passions with a community of
+              like-minded hobbyists.
+            </p>
+            <div class="socialLinks">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footerCol">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="explore.html">All Hobbies</a></li>
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="community.html">Community</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="about.html#contact">Contact</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Newsletter</h3>
+            <p>Get weekly hobby inspiration and tips.</p>
+            <form class="newsletterForm">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit" class="btnPrimary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <p>
+            &copy; 2023 Hobby Hive. CT053-3-1 FDD Group Project. All rights
+            reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../JS/home.js" defer></script>
+    <script src="../JS/script.js" defer></script>
+  </body>
+</html>

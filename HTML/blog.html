@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog | Hobby Hive - Discover & Share Your Passions</title>
+    <link rel="stylesheet" href="../CSS/blog.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navBar">
+      <div class="navContainer">
+        <div class="logo">
+          <a href="index.html">
+            <i class="fas fa-hive"></i>
+            <span>Hobby Hive</span>
+          </a>
+        </div>
+
+        <div class="navLinks" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="categories.html">Categories</a>
+          <a href="community.html">Community</a>
+          <a href="blog.html" class="active">Blog</a>
+          <a href="about.html">About</a>
+
+          <!-- Mobile Auth Buttons (Hidden on desktop/tablet) -->
+          <div class="mobileAuthButtons" id="mobileAuthButtons">
+            <a href="login.html" class="btnSecondary btnMobileAuth">Login</a>
+            <a href="signup.html" class="btnPrimary btnMobileAuth">Sign Up</a>
+          </div>
+        </div>
+
+        <div class="navActions">
+          <a href="login.html" class="btnSecondary desktopAuth">Login</a>
+          <a href="signup.html" class="btnPrimary desktopAuth">Sign Up</a>
+          <button class="menuToggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Blog Hero -->
+    <section class="blogHeader">
+      <div class="container">
+        <h1>Hobby Hive Blog</h1>
+        <p>Insights, tips, and stories from the world of hobbies</p>
+        <div class="heroStats">
+          <div class="statItem">
+            <i class="fas fa-newspaper"></i>
+            <span class="statNumber">248+</span>
+            <span class="statLabel">Articles Published</span>
+          </div>
+          <div class="statItem">
+            <i class="fas fa-users"></i>
+            <span class="statNumber">15K+</span>
+            <span class="statLabel">Monthly Readers</span>
+          </div>
+          <div class="statItem">
+            <i class="fas fa-pen-nib"></i>
+            <span class="statNumber">42</span>
+            <span class="statLabel">Expert Writers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW: Trending Topics Section -->
+    <section class="section trendingSection">
+      <div class="container">
+        <h2 class="sectionTitle">Trending Topics This Week</h2>
+        <p class="sectionSubtitle">
+          Discover what our community is most excited about
+        </p>
+
+        <div class="trendingGrid">
+          <div class="trendingCard">
+            <div class="trendingBadge">
+              <i class="fas fa-fire"></i> Hot Topic
+            </div>
+            <h3>Mindful Crafting</h3>
+            <p>How repetitive craft activities reduce anxiety by 45%</p>
+            <div class="trendingStats">
+              <span><i class="far fa-eye"></i> 2.4K views</span>
+              <span><i class="far fa-comment"></i> 184 comments</span>
+            </div>
+          </div>
+
+          <div class="trendingCard">
+            <div class="trendingBadge">
+              <i class="fas fa-chart-line"></i> Rising Trend
+            </div>
+            <h3>Urban Gardening 2024</h3>
+            <p>Vertical farming innovations for apartment dwellers</p>
+            <div class="trendingStats">
+              <span><i class="far fa-eye"></i> 1.8K views</span>
+              <span><i class="far fa-comment"></i> 96 comments</span>
+            </div>
+          </div>
+
+          <div class="trendingCard">
+            <div class="trendingBadge">
+              <i class="fas fa-video"></i> Live Series
+            </div>
+            <h3>Digital Art Masterclass</h3>
+            <p>Free weekly sessions with professional digital artists</p>
+            <div class="trendingStats">
+              <span><i class="far fa-eye"></i> 3.1K views</span>
+              <span><i class="far fa-calendar"></i> Every Friday</span>
+            </div>
+          </div>
+
+          <div class="trendingCard">
+            <div class="trendingBadge">
+              <i class="fas fa-users"></i> Community Pick
+            </div>
+            <h3>Board Game Nights</h3>
+            <p>How local gaming groups are building social connections</p>
+            <div class="trendingStats">
+              <span><i class="far fa-eye"></i> 1.5K views</span>
+              <span><i class="far fa-comment"></i> 203 comments</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Content -->
+    <section class="section">
+      <div class="container">
+        <!-- Blog Filters -->
+        <div class="blogFilters">
+          <div class="filterGroup">
+            <button class="blogFilter active">All Topics</button>
+            <button class="blogFilter">Crafts</button>
+            <button class="blogFilter">DIY</button>
+            <button class="blogFilter">Games</button>
+            <button class="blogFilter">Music</button>
+            <button class="blogFilter">Photography</button>
+            <button class="blogFilter">Travel</button>
+            <button class="blogFilter">Cooking</button>
+            <button class="blogFilter">Gardening</button>
+          </div>
+
+          <div class="filterControls">
+            <div class="searchBox">
+              <i class="fas fa-search"></i>
+              <input
+                type="text"
+                id="blogSearch"
+                placeholder="Search blog posts..."
+              />
+            </div>
+            <div class="sortDropdown">
+              <select id="sortPosts">
+                <option value="newest">Newest First</option>
+                <option value="popular">Most Popular</option>
+                <option value="oldest">Oldest First</option>
+                <option value="az">A to Z</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Post -->
+        <div class="featuredPost">
+          <div class="featuredImage">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1661266872973-47ab133b41c3?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Hobby benefits"
+            />
+          </div>
+          <div class="featuredContent">
+            <span class="featuredBadge">Editor's Pick</span>
+            <span class="blogDate">May 15, 2023</span>
+            <h2>
+              How Hobbies Improve Mental Health: The Science Behind Happiness
+            </h2>
+            <p>
+              Discover the psychological benefits of engaging in hobbies and how
+              they contribute to overall wellbeing. Learn how creative pursuits
+              can reduce stress and increase life satisfaction through
+              neuroscience-backed evidence.
+            </p>
+            <div class="postMeta">
+              <span class="author">
+                <img
+                  src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=50&h=50&fit=crop&crop=face"
+                  alt="Author"
+                />
+                By Radhika Sharma
+              </span>
+              <span class="readTime"
+                ><i class="far fa-clock"></i> 5 min read</span
+              >
+              <span class="views"><i class="far fa-eye"></i> 3.2K views</span>
+            </div>
+            <div class="featuredTags">
+              <span class="tag">Psychology</span>
+              <span class="tag">Wellness</span>
+              <span class="tag">Research</span>
+            </div>
+            <a href="blog-article.html" class="btnPrimary">Read Full Article</a>
+          </div>
+        </div>
+
+        <!-- NEW: Featured Authors Section -->
+        <div class="featuredAuthors">
+          <h3>Featured This Month</h3>
+          <div class="authorsGrid">
+            <div class="authorCard">
+              <img
+                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
+                alt="Author"
+              />
+              <h4>Michael Chen</h4>
+              <span class="authorTitle">Photography Expert</span>
+              <p>20+ years experience in landscape photography</p>
+              <a href="#" class="authorLink"
+                >View Articles <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+
+            <div class="authorCard">
+              <img
+                src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&h=100&fit=crop&crop=face"
+                alt="Author"
+              />
+              <h4>Sarah Johnson</h4>
+              <span class="authorTitle">Crafting Specialist</span>
+              <p>Author of "Modern Crafts for Mindful Living"</p>
+              <a href="#" class="authorLink"
+                >View Articles <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+
+            <div class="authorCard">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face"
+                alt="Author"
+              />
+              <h4>David Park</h4>
+              <span class="authorTitle">Music Educator</span>
+              <p>Juilliard graduate, specializes in adult learning</p>
+              <a href="#" class="authorLink"
+                >View Articles <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blog Grid -->
+        <div class="blogHeaderRow">
+          <h2 class="sectionTitle">Latest Articles</h2>
+          <div class="viewControls">
+            <button class="viewBtn active" data-view="grid">
+              <i class="fas fa-th"></i>
+            </button>
+            <button class="viewBtn" data-view="list">
+              <i class="fas fa-list"></i>
+            </button>
+          </div>
+        </div>
+        <p class="sectionSubtitle">
+          Fresh content to inspire your next hobby adventure
+        </p>
+
+        <div class="blogGrid" id="blogGrid">
+          <!-- Blog Card 1 -->
+          <div class="blogCard">
+            <div class="blogImage">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1726481791531-f2d4d0a208c2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Getting started"
+              />
+            </div>
+            <div class="blogContent">
+              <div class="blogHeaderMeta">
+                <span class="blogCategory">Beginner's Guide</span>
+                <button class="saveBtn" title="Save for later">
+                  <i class="far fa-bookmark"></i>
+                </button>
+              </div>
+              <span class="blogDate">May 10, 2023</span>
+              <h3>5 Hobbies You Can Start for Under $50</h3>
+              <p>
+                Beginner-friendly hobbies that won't break the bank. From
+                drawing to hiking, discover affordable ways to explore new
+                interests.
+              </p>
+              <div class="postMeta">
+                <span class="author">
+                  <img
+                    src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=40&h=40&fit=crop&crop=face"
+                    alt="Author"
+                  />
+                  By Nicolas Roy
+                </span>
+                <span class="readTime"
+                  ><i class="far fa-clock"></i> 4 min read</span
+                >
+              </div>
+              <div class="cardStats">
+                <span><i class="far fa-heart"></i> 142</span>
+                <span><i class="far fa-comment"></i> 24</span>
+                <span><i class="fas fa-chart-line"></i> Trending</span>
+              </div>
+              <a href="#" class="readMore"
+                >Read More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Blog Card 2 -->
+          <div class="blogCard">
+            <div class="blogImage">
+              <img
+                src="https://images.pexels.com/photos/6969681/pexels-photo-6969681.jpeg"
+                alt="Community"
+              />
+            </div>
+            <div class="blogContent">
+              <div class="blogHeaderMeta">
+                <span class="blogCategory">Community</span>
+                <button class="saveBtn" title="Save for later">
+                  <i class="far fa-bookmark"></i>
+                </button>
+              </div>
+              <span class="blogDate">May 5, 2023</span>
+              <h3>Building Connections Through Shared Interests</h3>
+              <p>
+                How hobby communities create meaningful friendships and support
+                networks. Stories from our members about finding their tribe.
+              </p>
+              <div class="postMeta">
+                <span class="author">
+                  <img
+                    src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=40&h=40&fit=crop&crop=face"
+                    alt="Author"
+                  />
+                  By Riyana Patel
+                </span>
+                <span class="readTime"
+                  ><i class="far fa-clock"></i> 6 min read</span
+                >
+              </div>
+              <div class="cardStats">
+                <span><i class="far fa-heart"></i> 89</span>
+                <span><i class="far fa-comment"></i> 31</span>
+                <span><i class="fas fa-share"></i> 45</span>
+              </div>
+              <a href="#" class="readMore"
+                >Read More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Blog Card 3 -->
+          <div class="blogCard">
+            <div class="blogImage">
+              <img
+                src="https://images.unsplash.com/photo-1605019460098-6650e17d7dcd?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Photography tips"
+              />
+            </div>
+            <div class="blogContent">
+              <div class="blogHeaderMeta">
+                <span class="blogCategory">Photography</span>
+                <button class="saveBtn" title="Save for later">
+                  <i class="far fa-bookmark"></i>
+                </button>
+              </div>
+              <span class="blogDate">April 28, 2023</span>
+              <h3>Smartphone Photography: Pro Tips for Amateurs</h3>
+              <p>
+                You don't need an expensive camera to take great photos. Learn
+                professional techniques using just your smartphone.
+              </p>
+              <div class="postMeta">
+                <span class="author">
+                  <img
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face"
+                    alt="Author"
+                  />
+                  By Aditya Verma
+                </span>
+                <span class="readTime"
+                  ><i class="far fa-clock"></i> 7 min read</span
+                >
+              </div>
+              <div class="cardStats">
+                <span><i class="far fa-heart"></i> 214</span>
+                <span><i class="far fa-comment"></i> 42</span>
+                <span><i class="fas fa-chart-line"></i> Trending</span>
+              </div>
+              <a href="#" class="readMore"
+                >Read More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Blog Card 4 -->
+          <div class="blogCard">
+            <div class="blogImage">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1712325632272-bd6891435fc4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Gardening"
+              />
+            </div>
+            <div class="blogContent">
+              <div class="blogHeaderMeta">
+                <span class="blogCategory">DIY</span>
+                <button class="saveBtn" title="Save for later">
+                  <i class="far fa-bookmark"></i>
+                </button>
+              </div>
+              <span class="blogDate">April 22, 2023</span>
+              <h3>Urban Gardening: Growing Food in Small Spaces</h3>
+              <p>
+                Transform your balcony or small yard into a productive garden.
+                Tips for container gardening and vertical planting systems.
+              </p>
+              <div class="postMeta">
+                <span class="author">
+                  <img
+                    src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=40&h=40&fit=crop&crop=face"
+                    alt="Author"
+                  />
+                  By Radhika Sharma
+                </span>
+                <span class="readTime"
+                  ><i class="far fa-clock"></i> 8 min read</span
+                >
+              </div>
+              <div class="cardStats">
+                <span><i class="far fa-heart"></i> 156</span>
+                <span><i class="far fa-comment"></i> 28</span>
+                <span><i class="fas fa-share"></i> 67</span>
+              </div>
+              <a href="#" class="readMore"
+                >Read More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Blog Card 5 -->
+          <div class="blogCard">
+            <div class="blogImage">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1681738777666-21c0e82bbe51?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Music"
+              />
+            </div>
+            <div class="blogContent">
+              <div class="blogHeaderMeta">
+                <span class="blogCategory">Music</span>
+                <button class="saveBtn" title="Save for later">
+                  <i class="far fa-bookmark"></i>
+                </button>
+              </div>
+              <span class="blogDate">April 15, 2023</span>
+              <h3>Learning an Instrument as an Adult: Myths vs Reality</h3>
+              <p>
+                Debunking common myths about learning music later in life.
+                Success stories and practical advice for adult beginners.
+              </p>
+              <div class="postMeta">
+                <span class="author">
+                  <img
+                    src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=40&h=40&fit=crop&crop=face"
+                    alt="Author"
+                  />
+                  By Dipika Singh
+                </span>
+                <span class="readTime"
+                  ><i class="far fa-clock"></i> 5 min read</span
+                >
+              </div>
+              <div class="cardStats">
+                <span><i class="far fa-heart"></i> 178</span>
+                <span><i class="far fa-comment"></i> 39</span>
+                <span><i class="fas fa-chart-line"></i> Trending</span>
+              </div>
+              <a href="#" class="readMore"
+                >Read More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Blog Card 6 -->
+          <div class="blogCard">
+            <div class="blogImage">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1664476342157-0febec7323b7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Games"
+              />
+            </div>
+            <div class="blogContent">
+              <div class="blogHeaderMeta">
+                <span class="blogCategory">Games</span>
+                <button class="saveBtn" title="Save for later">
+                  <i class="far fa-bookmark"></i>
+                </button>
+              </div>
+              <span class="blogDate">April 8, 2023</span>
+              <h3>The Social Benefits of Tabletop Gaming</h3>
+              <p>
+                How board games and RPGs build social skills, creativity, and
+                problem-solving abilities. Plus, recommendations for
+                beginner-friendly games.
+              </p>
+              <div class="postMeta">
+                <span class="author">
+                  <img
+                    src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face"
+                    alt="Author"
+                  />
+                  By Roman Lee
+                </span>
+                <span class="readTime"
+                  ><i class="far fa-clock"></i> 6 min read</span
+                >
+              </div>
+              <div class="cardStats">
+                <span><i class="far fa-heart"></i> 121</span>
+                <span><i class="far fa-comment"></i> 45</span>
+                <span><i class="fas fa-share"></i> 52</span>
+              </div>
+              <a href="#" class="readMore"
+                >Read More <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- NEW: Resources Section -->
+        <div class="resourcesSection">
+          <div class="resourcesHeader">
+            <h2>Free Resources</h2>
+            <p>Downloadable guides, templates, and tools for hobbyists</p>
+          </div>
+          <div class="resourcesGrid">
+            <div class="resourceCard">
+              <div class="resourceIcon">
+                <i class="fas fa-download"></i>
+              </div>
+              <h3>Beginners Guide PDF</h3>
+              <p>Step-by-step guide to starting 10 popular hobbies</p>
+              <a href="#" class="resourceDownload"
+                >Download <i class="fas fa-arrow-down"></i
+              ></a>
+            </div>
+
+            <div class="resourceCard">
+              <div class="resourceIcon">
+                <i class="fas fa-calendar-alt"></i>
+              </div>
+              <h3>Hobby Planner</h3>
+              <p>Printable weekly planner for tracking progress</p>
+              <a href="#" class="resourceDownload"
+                >Download <i class="fas fa-arrow-down"></i
+              ></a>
+            </div>
+
+            <div class="resourceCard">
+              <div class="resourceIcon">
+                <i class="fas fa-video"></i>
+              </div>
+              <h3>Video Tutorials</h3>
+              <p>Access 50+ free video tutorials across categories</p>
+              <a href="#" class="resourceDownload"
+                >Access <i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+
+            <div class="resourceCard">
+              <div class="resourceIcon">
+                <i class="fas fa-tools"></i>
+              </div>
+              <h3>DIY Toolkits</h3>
+              <p>Essential tool lists and buying guides</p>
+              <a href="#" class="resourceDownload"
+                >View <i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- NEW: Most Popular Articles -->
+        <div class="popularSection">
+          <h2 class="sectionTitle">Most Popular This Month</h2>
+          <div class="popularGrid">
+            <div class="popularCard">
+              <div class="popularRank">#1</div>
+              <h3>The Neuroscience of Creative Hobbies</h3>
+              <p>How creative activities change brain structure and function</p>
+              <div class="popularMeta">
+                <span><i class="far fa-eye"></i> 12.4K views</span>
+                <span><i class="far fa-clock"></i> 8 min</span>
+              </div>
+            </div>
+
+            <div class="popularCard">
+              <div class="popularRank">#2</div>
+              <h3>Zero-Waste Crafting Guide</h3>
+              <p>
+                Sustainable materials and techniques for eco-friendly crafts
+              </p>
+              <div class="popularMeta">
+                <span><i class="far fa-eye"></i> 9.8K views</span>
+                <span><i class="far fa-clock"></i> 6 min</span>
+              </div>
+            </div>
+
+            <div class="popularCard">
+              <div class="popularRank">#3</div>
+              <h3>Home Recording Studio Setup</h3>
+              <p>Professional quality recording on a budget</p>
+              <div class="popularMeta">
+                <span><i class="far fa-eye"></i> 8.2K views</span>
+                <span><i class="far fa-clock"></i> 10 min</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+          <button class="paginationBtn" disabled>
+            <i class="fas fa-chevron-left"></i> Previous
+          </button>
+          <div class="pageNumbers">
+            <span class="pageActive">1</span>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <span>...</span>
+            <a href="#">8</a>
+          </div>
+          <button class="paginationBtn">
+            Next <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW: Community Spotlight Section -->
+    <section class="section spotlightSection">
+      <div class="container">
+        <div class="spotlightHeader">
+          <h2>Community Spotlight</h2>
+          <p>Real stories from our hobbyist community members</p>
+        </div>
+        <div class="spotlightGrid">
+          <div class="spotlightCard">
+            <div class="spotlightImage">
+              <img
+                src="https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?q=80&w=1167&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Community Story"
+              />
+            </div>
+            <div class="spotlightContent">
+              <h3>From Hobby to Business</h3>
+              <p class="spotlightQuote">
+                "What started as weekend pottery turned into my full-time
+                ceramic studio. Hobby Hive connected me with my first
+                customers!"
+              </p>
+              <div class="spotlightAuthor">
+                <img
+                  src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=60&h=60&fit=crop&crop=face"
+                  alt="Author"
+                />
+                <div>
+                  <h4>Maria Rodriguez</h4>
+                  <span>Pottery Artist, New York</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="spotlightCard">
+            <div class="spotlightImage">
+              <img
+                src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Community Story"
+              />
+            </div>
+            <div class="spotlightContent">
+              <h3>Finding Community in Retirement</h3>
+              <p class="spotlightQuote">
+                "After retiring, I felt isolated. Now I run a weekly photography
+                group with friends I met through Hobby Hive."
+              </p>
+              <div class="spotlightAuthor">
+                <img
+                  src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=60&h=60&fit=crop&crop=face"
+                  alt="Author"
+                />
+                <div>
+                  <h4>Robert Chen</h4>
+                  <span>Photography Enthusiast, Chicago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section ctaSection">
+      <div class="container">
+        <div class="ctaContent">
+          <div class="ctaIcon">
+            <i class="fas fa-envelope-open-text"></i>
+          </div>
+          <h2>Never Miss a Post</h2>
+          <p>
+            Subscribe to our blog newsletter for weekly hobby inspiration, tips,
+            and stories delivered to your inbox. Join 15,000+ subscribers.
+          </p>
+          <form class="newsletterForm large">
+            <input type="email" placeholder="Your email address" required />
+            <button type="submit" class="btnPrimary btnLarge">
+              Subscribe Now
+            </button>
+          </form>
+          <p class="ctaNote">
+            By subscribing, you agree to our Privacy Policy. Unsubscribe
+            anytime.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footerGrid">
+          <div class="footerCol">
+            <div class="footerLogo">
+              <i class="fas fa-hive"></i>
+              <span>Hobby Hive</span>
+            </div>
+            <p>
+              Discover, learn, and share your passions with a community of
+              like-minded hobbyists.
+            </p>
+            <div class="socialLinks">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footerCol">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="explore.html">All Hobbies</a></li>
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="community.html">Community</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="about.html#contact">Contact</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Newsletter</h3>
+            <p>Get weekly hobby inspiration and tips.</p>
+            <form class="newsletterForm">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit" class="btnPrimary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <p>
+            &copy; 2023 Hobby Hive. CT053-3-1 FDD Group Project. All rights
+            reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/blog.js"></script>
+  </body>
+</html>

@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Help Center | Hobby Hive</title>
+    <link rel="stylesheet" href="../CSS/help-center.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navBar">
+      <div class="navContainer">
+        <div class="logo">
+          <a href="index.html">
+            <i class="fas fa-hive"></i>
+            <span>Hobby Hive</span>
+          </a>
+        </div>
+
+        <div class="navLinks" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="categories.html">Categories</a>
+          <a href="community.html">Community</a>
+          <a href="help-center.html" class="active">Help Center</a>
+
+          <!-- Mobile Auth Buttons -->
+          <div class="mobileAuthButtons" id="mobileAuthButtons">
+            <a href="login.html" class="btnSecondary btnMobileAuth">Login</a>
+            <a href="signup.html" class="btnPrimary btnMobileAuth">Sign Up</a>
+          </div>
+        </div>
+
+        <div class="navActions">
+          <a href="login.html" class="btnSecondary desktopAuth">Login</a>
+          <a href="signup.html" class="btnPrimary desktopAuth">Sign Up</a>
+          <button class="menuToggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SECTION 1: Help Center Hero -->
+    <section class="helpHero">
+      <div class="container">
+        <div class="heroContent">
+          <h1>How can we help you?</h1>
+          <p>
+            Find answers, guides, and support for all your Hobby Hive questions
+          </p>
+
+          <div class="searchContainer">
+            <div class="searchBox">
+              <i class="fas fa-search"></i>
+              <input
+                type="text"
+                id="helpSearch"
+                placeholder="Search for help articles, guides, or FAQs..."
+              />
+              <button class="btnPrimary" id="helpSearchBtn">Search</button>
+            </div>
+          </div>
+
+          <div class="quickLinks">
+            <a href="#faq" class="quickLink">
+              <i class="fas fa-question-circle"></i>
+              <span>FAQs</span>
+            </a>
+            <a href="#guides" class="quickLink">
+              <i class="fas fa-book-open"></i>
+              <span>Guides</span>
+            </a>
+            <a href="#contact" class="quickLink">
+              <i class="fas fa-headset"></i>
+              <span>Contact Support</span>
+            </a>
+            <a href="#community" class="quickLink">
+              <i class="fas fa-users"></i>
+              <span>Community Help</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Help Categories -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">Browse Help Topics</h2>
+        <p class="sectionSubtitle">Find answers organized by category</p>
+
+        <div class="helpCategories">
+          <div class="helpCategoryCard">
+            <div class="categoryIcon">
+              <i class="fas fa-user-circle"></i>
+            </div>
+            <h3>Account & Profile</h3>
+            <p>Login, registration, profile settings, and account management</p>
+            <div class="articleCount">12 articles</div>
+            <button class="btnSmall viewCategory">View Articles</button>
+          </div>
+
+          <div class="helpCategoryCard">
+            <div class="categoryIcon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3>Learning & Courses</h3>
+            <p>Course access, progress tracking, and learning tools</p>
+            <div class="articleCount">18 articles</div>
+            <button class="btnSmall viewCategory">View Articles</button>
+          </div>
+
+          <div class="helpCategoryCard">
+            <div class="categoryIcon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Community</h3>
+            <p>Forums, groups, messaging, and community features</p>
+            <div class="articleCount">15 articles</div>
+            <button class="btnSmall viewCategory">View Articles</button>
+          </div>
+
+          <div class="helpCategoryCard">
+            <div class="categoryIcon">
+              <i class="fas fa-credit-card"></i>
+            </div>
+            <h3>Billing & Payments</h3>
+            <p>Subscriptions, payments, invoices, and refunds</p>
+            <div class="articleCount">8 articles</div>
+            <button class="btnSmall viewCategory">View Articles</button>
+          </div>
+
+          <div class="helpCategoryCard">
+            <div class="categoryIcon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3>App & Technical</h3>
+            <p>App usage, technical issues, and troubleshooting</p>
+            <div class="articleCount">22 articles</div>
+            <button class="btnSmall viewCategory">View Articles</button>
+          </div>
+
+          <div class="helpCategoryCard">
+            <div class="categoryIcon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Safety & Privacy</h3>
+            <p>Security, privacy settings, and community guidelines</p>
+            <div class="articleCount">10 articles</div>
+            <button class="btnSmall viewCategory">View Articles</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Frequently Asked Questions -->
+    <section class="section bgLight" id="faq">
+      <div class="container">
+        <h2 class="sectionTitle">Frequently Asked Questions</h2>
+        <p class="sectionSubtitle">Quick answers to common questions</p>
+
+        <div class="faqContainer">
+          <div class="faqSearch">
+            <input type="text" placeholder="Search FAQs..." id="faqSearch" />
+            <button class="btnSecondary" id="faqSearchBtn">Search</button>
+          </div>
+
+          <div class="faqList">
+            <div class="faqItem">
+              <div class="faqQuestion">
+                <h3>How do I reset my password?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faqAnswer">
+                <p>
+                  To reset your password, go to the login page and click "Forgot
+                  Password". Enter your email address and we'll send you a
+                  password reset link. The link will expire in 24 hours for
+                  security reasons.
+                </p>
+                <div class="faqMeta">
+                  <span><i class="far fa-clock"></i> Updated 2 days ago</span>
+                  <span><i class="far fa-eye"></i> 1,245 views</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="faqItem">
+              <div class="faqQuestion">
+                <h3>Can I cancel my subscription anytime?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faqAnswer">
+                <p>
+                  Yes, you can cancel your subscription at any time. Go to
+                  Account Settings > Billing > Subscriptions and click "Cancel
+                  Subscription". You'll continue to have access until the end of
+                  your current billing period.
+                </p>
+                <div class="faqMeta">
+                  <span><i class="far fa-clock"></i> Updated 1 week ago</span>
+                  <span><i class="far fa-eye"></i> 892 views</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="faqItem">
+              <div class="faqQuestion">
+                <h3>How do I join a community group?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faqAnswer">
+                <p>
+                  Browse available groups in the Community section. Click on any
+                  group to see its details, then click "Join Group". Some groups
+                  may require approval from the group admin before you can join.
+                </p>
+                <div class="faqMeta">
+                  <span><i class="far fa-clock"></i> Updated 3 days ago</span>
+                  <span><i class="far fa-eye"></i> 567 views</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="faqItem">
+              <div class="faqQuestion">
+                <h3>Is there a mobile app available?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faqAnswer">
+                <p>
+                  Yes! Hobby Hive is available on both iOS and Android. You can
+                  download it from the App Store or Google Play Store. The
+                  mobile app includes all core features plus push notifications
+                  for community updates.
+                </p>
+                <div class="faqMeta">
+                  <span><i class="far fa-clock"></i> Updated 1 month ago</span>
+                  <span><i class="far fa-eye"></i> 1,532 views</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="faqItem">
+              <div class="faqQuestion">
+                <h3>How do I report inappropriate content?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faqAnswer">
+                <p>
+                  Click the three dots (...) next to any content and select
+                  "Report". You'll be asked to choose a reason for reporting.
+                  Our moderation team reviews all reports within 24 hours and
+                  takes appropriate action.
+                </p>
+                <div class="faqMeta">
+                  <span><i class="far fa-clock"></i> Updated 2 weeks ago</span>
+                  <span><i class="far fa-eye"></i> 324 views</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="faqActions">
+            <button class="btnSecondary" id="viewAllFaq">
+              <i class="fas fa-list"></i> View All FAQs
+            </button>
+            <button class="btnPrimary" id="suggestQuestion">
+              <i class="fas fa-plus"></i> Suggest a Question
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Popular Help Articles -->
+    <section class="section" id="guides">
+      <div class="container">
+        <div class="sectionHeader">
+          <div>
+            <h2 class="sectionTitle">Popular Help Articles</h2>
+            <p class="sectionSubtitle">Most viewed help guides and tutorials</p>
+          </div>
+          <div class="viewControls">
+            <button class="btnSecondary" id="sortArticles">
+              <i class="fas fa-sort"></i> Sort by Popularity
+            </button>
+          </div>
+        </div>
+
+        <div class="articlesGrid">
+          <div class="articleCard">
+            <div class="articleHeader">
+              <span class="articleCategory">Account & Profile</span>
+              <span class="articleViews"><i class="far fa-eye"></i> 2,458</span>
+            </div>
+            <h3>Setting Up Your Hobby Hive Profile</h3>
+            <p>
+              Complete guide to creating an engaging profile that attracts
+              like-minded hobbyists
+            </p>
+            <div class="articleMeta">
+              <span><i class="far fa-clock"></i> 5 min read</span>
+              <span><i class="far fa-thumbs-up"></i> 98% helpful</span>
+            </div>
+            <button class="btnSmall readArticle">Read Article</button>
+          </div>
+
+          <div class="articleCard">
+            <div class="articleHeader">
+              <span class="articleCategory">Community</span>
+              <span class="articleViews"><i class="far fa-eye"></i> 1,892</span>
+            </div>
+            <h3>Community Guidelines & Best Practices</h3>
+            <p>
+              Learn how to engage positively and make the most of our community
+              features
+            </p>
+            <div class="articleMeta">
+              <span><i class="far fa-clock"></i> 7 min read</span>
+              <span><i class="far fa-thumbs-up"></i> 95% helpful</span>
+            </div>
+            <button class="btnSmall readArticle">Read Article</button>
+          </div>
+
+          <div class="articleCard">
+            <div class="articleHeader">
+              <span class="articleCategory">Learning & Courses</span>
+              <span class="articleViews"><i class="far fa-eye"></i> 1,567</span>
+            </div>
+            <h3>Tracking Your Learning Progress</h3>
+            <p>
+              How to use our progress tracking features and set learning goals
+            </p>
+            <div class="articleMeta">
+              <span><i class="far fa-clock"></i> 4 min read</span>
+              <span><i class="far fa-thumbs-up"></i> 96% helpful</span>
+            </div>
+            <button class="btnSmall readArticle">Read Article</button>
+          </div>
+
+          <div class="articleCard">
+            <div class="articleHeader">
+              <span class="articleCategory">App & Technical</span>
+              <span class="articleViews"><i class="far fa-eye"></i> 1,234</span>
+            </div>
+            <h3>Mobile App Features & Tips</h3>
+            <p>
+              Make the most of Hobby Hive on your mobile device with these tips
+            </p>
+            <div class="articleMeta">
+              <span><i class="far fa-clock"></i> 6 min read</span>
+              <span><i class="far fa-thumbs-up"></i> 92% helpful</span>
+            </div>
+            <button class="btnSmall readArticle">Read Article</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Contact Support -->
+    <section class="section bgLight" id="contact">
+      <div class="container">
+        <h2 class="sectionTitle">Contact Our Support Team</h2>
+        <p class="sectionSubtitle">
+          Get personalized help from our support specialists
+        </p>
+
+        <div class="contactContainer">
+          <div class="contactOptions">
+            <div class="contactCard">
+              <div class="contactIcon">
+                <i class="fas fa-comments"></i>
+              </div>
+              <h3>Live Chat</h3>
+              <p>Chat with our support team in real-time</p>
+              <div class="contactInfo">
+                <span><i class="far fa-clock"></i> Available 24/7</span>
+                <span><i class="fas fa-bolt"></i> Instant response</span>
+              </div>
+              <button class="btnPrimary startChat">
+                <i class="fas fa-comment-dots"></i> Start Chat
+              </button>
+            </div>
+
+            <div class="contactCard">
+              <div class="contactIcon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <h3>Email Support</h3>
+              <p>Send us an email and we'll respond within 24 hours</p>
+              <div class="contactInfo">
+                <span><i class="far fa-clock"></i> Response in 24h</span>
+                <span><i class="fas fa-paperclip"></i> Attach files</span>
+              </div>
+              <button class="btnPrimary sendEmail">
+                <i class="fas fa-paper-plane"></i> Send Email
+              </button>
+            </div>
+
+            <div class="contactCard">
+              <div class="contactIcon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <h3>Phone Support</h3>
+              <p>Speak directly with a support specialist</p>
+              <div class="contactInfo">
+                <span><i class="far fa-clock"></i> Mon-Fri, 9AM-6PM</span>
+                <span><i class="fas fa-globe"></i> Global numbers</span>
+              </div>
+              <button class="btnPrimary callSupport">
+                <i class="fas fa-phone-alt"></i> Call Now
+              </button>
+            </div>
+          </div>
+
+          <div class="contactFormContainer">
+            <h3>Submit a Support Ticket</h3>
+            <form class="supportForm" id="supportForm">
+              <div class="formGroup">
+                <label for="supportName">Your Name</label>
+                <input
+                  type="text"
+                  id="supportName"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <div class="formGroup">
+                <label for="supportEmail">Email Address</label>
+                <input
+                  type="email"
+                  id="supportEmail"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+
+              <div class="formGroup">
+                <label for="supportCategory">Issue Category</label>
+                <select id="supportCategory" required>
+                  <option value="">Select a category</option>
+                  <option value="account">Account Issues</option>
+                  <option value="technical">Technical Problems</option>
+                  <option value="billing">Billing & Payments</option>
+                  <option value="content">Content & Community</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="formGroup">
+                <label for="supportMessage">Describe Your Issue</label>
+                <textarea
+                  id="supportMessage"
+                  placeholder="Please describe your issue in detail..."
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="formGroup">
+                <label class="checkboxLabel">
+                  <input type="checkbox" required />
+                  <span class="checkmark"></span>
+                  I agree to the terms of service and privacy policy
+                </label>
+              </div>
+
+              <button type="submit" class="btnPrimary btnLarge">
+                <i class="fas fa-paper-plane"></i> Submit Ticket
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Community Help -->
+    <section class="section" id="community">
+      <div class="container">
+        <h2 class="sectionTitle">Community Help Forum</h2>
+        <p class="sectionSubtitle">Get help from fellow Hobby Hive members</p>
+
+        <div class="communityHelp">
+          <div class="forumStats">
+            <div class="statItem">
+              <i class="fas fa-comments"></i>
+              <div>
+                <h3>2,458</h3>
+                <p>Active Discussions</p>
+              </div>
+            </div>
+            <div class="statItem">
+              <i class="fas fa-users"></i>
+              <div>
+                <h3>892</h3>
+                <p>Helpful Members</p>
+              </div>
+            </div>
+            <div class="statItem">
+              <i class="fas fa-check-circle"></i>
+              <div>
+                <h3>94%</h3>
+                <p>Questions Answered</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="forumTopics">
+            <h3>Popular Forum Topics</h3>
+            <div class="topicsList">
+              <div class="topicItem">
+                <div class="topicIcon">
+                  <i class="fas fa-question-circle"></i>
+                </div>
+                <div class="topicContent">
+                  <h4>How to create engaging project posts?</h4>
+                  <p>
+                    Get tips on sharing your projects effectively in the
+                    community
+                  </p>
+                  <div class="topicMeta">
+                    <span><i class="fas fa-reply"></i> 24 replies</span>
+                    <span><i class="far fa-eye"></i> 456 views</span>
+                  </div>
+                </div>
+                <button class="btnSmall viewTopic">Join Discussion</button>
+              </div>
+
+              <div class="topicItem">
+                <div class="topicIcon">
+                  <i class="fas fa-lightbulb"></i>
+                </div>
+                <div class="topicContent">
+                  <h4>Beginner tips for pottery wheel?</h4>
+                  <p>Share experiences and advice for pottery beginners</p>
+                  <div class="topicMeta">
+                    <span><i class="fas fa-reply"></i> 42 replies</span>
+                    <span><i class="far fa-eye"></i> 789 views</span>
+                  </div>
+                </div>
+                <button class="btnSmall viewTopic">Join Discussion</button>
+              </div>
+
+              <div class="topicItem">
+                <div class="topicIcon">
+                  <i class="fas fa-tools"></i>
+                </div>
+                <div class="topicContent">
+                  <h4>Recommended tools for woodworking?</h4>
+                  <p>
+                    Community recommendations for essential woodworking tools
+                  </p>
+                  <div class="topicMeta">
+                    <span><i class="fas fa-reply"></i> 18 replies</span>
+                    <span><i class="far fa-eye"></i> 312 views</span>
+                  </div>
+                </div>
+                <button class="btnSmall viewTopic">Join Discussion</button>
+              </div>
+            </div>
+
+            <div class="forumCTA">
+              <div class="ctaContent">
+                <i class="fas fa-hands-helping"></i>
+                <div>
+                  <h3>Join the Community Help Forum</h3>
+                  <p>
+                    Share your knowledge and help fellow hobbyists while earning
+                    community badges
+                  </p>
+                </div>
+              </div>
+              <button class="btnPrimary btnLarge" id="joinForum">
+                <i class="fas fa-sign-in-alt"></i> Visit Forum
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footerGrid">
+          <div class="footerCol">
+            <div class="footerLogo">
+              <i class="fas fa-hive"></i>
+              <span>Hobby Hive</span>
+            </div>
+            <p>
+              Discover, learn, and share your passions with a community of
+              like-minded hobbyists.
+            </p>
+            <div class="socialLinks">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footerCol">
+            <h3>Help & Support</h3>
+            <ul>
+              <li><a href="help-center.html">Help Center</a></li>
+              <li><a href="#faq">FAQs</a></li>
+              <li><a href="#contact">Contact Support</a></li>
+              <li><a href="#community">Community Forum</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Resources</h3>
+            <ul>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="#guides">Guides & Tutorials</a></li>
+              <li><a href="#">Community Guidelines</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Contact Info</h3>
+            <p><i class="fas fa-envelope"></i> support@hobbyhive.com</p>
+            <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+            <p><i class="fas fa-clock"></i> 24/7 Support Available</p>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <p>
+            &copy; 2023 Hobby Hive. CT053-3-1 FDD Group Project. All rights
+            reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Live Chat Widget -->
+    <div class="chatWidget" id="chatWidget">
+      <div class="chatHeader">
+        <h4><i class="fas fa-headset"></i> Live Chat Support</h4>
+        <button class="closeChat" id="closeChat">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="chatBody">
+        <div class="chatMessage agent">
+          <div class="messageContent">
+            <p>
+              Hello! I'm Sarah from Hobby Hive support. How can I help you
+              today?
+            </p>
+            <span class="messageTime">Just now</span>
+          </div>
+        </div>
+      </div>
+      <div class="chatInput">
+        <input type="text" placeholder="Type your message..." id="chatInput" />
+        <button class="sendChat" id="sendChat">
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Chat Toggle Button -->
+    <button class="chatToggle" id="chatToggle">
+      <i class="fas fa-comments"></i>
+      <span class="chatBadge">3</span>
+    </button>
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/help-center.js"></script>
+  </body>
+</html>

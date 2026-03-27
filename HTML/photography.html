@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photography | Hobby Hive</title>
+    <link rel="stylesheet" href="../CSS/categories-item.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navBar">
+      <div class="navContainer">
+        <div class="logo">
+          <a href="index.html">
+            <i class="fas fa-hive"></i>
+            <span>Hobby Hive</span>
+          </a>
+        </div>
+
+        <div class="navLinks" id="navLinks">
+          <a href="index.html" class="active">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="categories.html">Categories</a>
+          <a href="community.html">Community</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">About</a>
+
+          <!-- Mobile Auth Buttons (Hidden on desktop/tablet) -->
+          <div class="mobileAuthButtons" id="mobileAuthButtons">
+            <a href="login.html" class="btnSecondary btnMobileAuth">Login</a>
+            <a href="signup.html" class="btnPrimary btnMobileAuth">Sign Up</a>
+          </div>
+        </div>
+
+        <div class="navActions">
+          <a href="login.html" class="btnSecondary desktopAuth">Login</a>
+          <a href="signup.html" class="btnPrimary desktopAuth">Sign Up</a>
+          <button class="menuToggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Category Banner -->
+    <section
+      class="categoryBanner"
+      style="
+        background:
+          linear-gradient(rgba(31, 42, 68, 0.85), rgba(31, 42, 68, 0.9)),
+          url(&quot;https://images.unsplash.com/photo-1542038784456-1ea8e935640e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80&quot;);
+      "
+    >
+      <div class="container">
+        <div class="bannerContent">
+          <h1>Photography</h1>
+          <p>
+            Master the art of capturing moments. Learn composition, lighting,
+            editing, and various photography styles from basics to advanced
+            techniques.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Description -->
+    <section class="section">
+      <div class="container">
+        <div class="categoryDescription">
+          <h2 class="sectionTitle">About Photography</h2>
+          <p>
+            Photography is the art, application, and practice of creating
+            durable images by recording light. This category covers digital
+            photography, film photography, editing techniques, composition, and
+            various photography styles.
+          </p>
+          <p>
+            Benefits include improved observation skills, creative expression,
+            memory preservation, and potential income opportunities. Suitable
+            for complete beginners to experienced photographers looking to
+            refine their skills.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies Grid -->
+    <section class="section bgLight">
+      <div class="container">
+        <h2 class="sectionTitle">Photography Hobbies</h2>
+        <p class="sectionSubtitle">Browse all photography-related hobbies</p>
+
+        <div class="hobbyGrid">
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Portrait Photography"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Photography</span>
+              <h3>Portrait Photography</h3>
+              <p>Master lighting, composition, and editing for portraits</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 1.8k learners</span>
+                <span class="difficulty medium">Intermediate</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="hobby.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="portrait"
+                  data-title="Portrait Photography"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1501554728187-ce583db33af7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Landscape Photography"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Photography</span>
+              <h3>Landscape Photography</h3>
+              <p>Capture stunning natural scenes and vistas</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 2.3k learners</span>
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="hobby.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="landscape"
+                  data-title="Landscape Photography"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Street Photography"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Photography</span>
+              <h3>Street Photography</h3>
+              <p>Capture candid moments in public spaces</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 1.5k learners</span>
+                <span class="difficulty medium">Intermediate</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="hobby.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="street"
+                  data-title="Street Photography"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://i.ytimg.com/vi/CPbKkb1hn7I/maxresdefault.jpg"
+                alt="Food Photography"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Photography</span>
+              <h3>Food Photography</h3>
+              <p>Learn to make food look delicious in photos</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 1.1k learners</span>
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="hobby.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="food"
+                  data-title="Food Photography"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Photo Editing"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Photography</span>
+              <h3>Photo Editing Basics</h3>
+              <p>Learn Lightroom and Photoshop fundamentals</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 3.2k learners</span>
+                <span class="difficulty medium">Intermediate</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="hobby.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="editing"
+                  data-title="Photo Editing Basics"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Macro Photography"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Photography</span>
+              <h3>Macro Photography</h3>
+              <p>Explore the world of extreme close-ups</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 890 learners</span>
+                <span class="difficulty hard">Advanced</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="hobby.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="macro"
+                  data-title="Macro Photography"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Community Posts -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">Photography Community Posts</h2>
+        <p class="sectionSubtitle">See what photographers are sharing</p>
+
+        <div class="communityGrid">
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://media.istockphoto.com/id/1362890629/photo/artistic-young-photographer-smiling-in-her-office.jpg?s=612x612&w=0&k=20&c=vM6OGrWROF4xVTcPnh8o9Plbk-QEbf0p7LE-O-FqW-4="
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Katrina</h4>
+                <span>1 day ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <p>
+                Captured this amazing sunset at the beach yesterday. Golden hour
+                is truly magical!
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://media.istockphoto.com/id/524629294/video/silhouette-people-taking-picture-at-majestic-sunset.avif?s=640x640&k=20&c=N9WAJ4PS9GceTVJHfg6nw6oPc-MD1bMZardAyd31AM8="
+                  alt="Sunset photo"
+                />
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 156</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 42
+              </button>
+            </div>
+          </div>
+
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://media.istockphoto.com/id/2182216210/photo/professional-man-photographer-working-shooting-woman-model-using-digital-camera-and-flash.jpg?s=612x612&w=0&k=20&c=Qo8xTuocLHGPj8KB87sUJdZSw0Ux44P3tqVJvVqZMHM="
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Mr. Yadav</h4>
+                <span>3 days ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <p>
+                Hosting a beginner's photography workshop this Saturday! Join if
+                you want to learn basics.
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://media.istockphoto.com/id/488208446/photo/group-of-photographer-student-on-photography-shooting-workshop-course-outdoor.jpg?s=612x612&w=0&k=20&c=v1VCvomlzz0mYqTzm9RuFamMzDhxhmEd4w_5_z2gZNQ="
+                  alt="photo"
+                />
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 67</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 15
+              </button>
+            </div>
+          </div>
+
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://media.istockphoto.com/id/1852190119/photo/young-man-on-safari-journey-by-off-road-car-in-sri-lanka.jpg?s=612x612&w=0&k=20&c=VJ0x_BZ6ivx7H059WyeaTA5ArNOtXjU3olz6HzpehCU="
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Jacky bro</h4>
+                <span>1 week ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <p>
+                Looking for recommendations for a good entry-level mirrorless
+                camera. Budget around $800.
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://media.istockphoto.com/id/1852190119/photo/young-man-on-safari-journey-by-off-road-car-in-sri-lanka.jpg?s=612x612&w=0&k=20&c=VJ0x_BZ6ivx7H059WyeaTA5ArNOtXjU3olz6HzpehCU="
+                  alt="photo"
+                />
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 34</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 28
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="centerBtn">
+          <a href="community.html" class="btnPrimary"
+            >View All Community Posts</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footerGrid">
+          <div class="footerCol">
+            <div class="footerLogo">
+              <i class="fas fa-hive"></i>
+              <span>Hobby Hive</span>
+            </div>
+            <p>
+              Discover, learn, and share your passions with a community of
+              like-minded hobbyists.
+            </p>
+            <div class="socialLinks">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footerCol">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="explore.html">All Hobbies</a></li>
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="community.html">Community</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="about.html#contact">Contact</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Newsletter</h3>
+            <p>Get weekly hobby inspiration and tips.</p>
+            <form class="newsletterForm">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit" class="btnPrimary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <p>
+            &copy; 2023 Hobby Hive. CT053-3-1 FDD Group Project. All rights
+            reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/categories-item.js"></script>
+  </body>
+</html>

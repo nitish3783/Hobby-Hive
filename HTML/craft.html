@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crafts | Hobby Hive</title>
+    <link rel="stylesheet" href="../CSS/categories-item.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navBar">
+      <div class="navContainer">
+        <div class="logo">
+          <a href="index.html">
+            <i class="fas fa-hive"></i>
+            <span>Hobby Hive</span>
+          </a>
+        </div>
+
+        <div class="navLinks" id="navLinks">
+          <a href="index.html" class="active">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="categories.html">Categories</a>
+          <a href="community.html">Community</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">About</a>
+
+          <!-- Mobile Auth Buttons (Hidden on desktop/tablet) -->
+          <div class="mobileAuthButtons" id="mobileAuthButtons">
+            <a href="login.html" class="btnSecondary btnMobileAuth">Login</a>
+            <a href="signup.html" class="btnPrimary btnMobileAuth">Sign Up</a>
+          </div>
+        </div>
+
+        <div class="navActions">
+          <a href="login.html" class="btnSecondary desktopAuth">Login</a>
+          <a href="signup.html" class="btnPrimary desktopAuth">Sign Up</a>
+          <button class="menuToggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Category Banner -->
+    <section
+      class="categoryBanner"
+      style="
+        background: linear-gradient(
+          rgba(31, 42, 68, 0.85),
+          rgba(31, 42, 68, 0.9)
+        );
+      "
+    >
+      <div class="container">
+        <div class="bannerContent">
+          <h1>Crafts</h1>
+          <p>
+            Explore creative crafts including pottery, painting, knitting,
+            sewing, and more. Unleash your artistic side with our guided
+            tutorials.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Description -->
+    <section class="section">
+      <div class="container">
+        <div class="categoryDescription">
+          <h2 class="sectionTitle">About Crafts</h2>
+          <p>
+            Crafts are activities involving the making of decorative or
+            functional objects by hand. This category includes a wide range of
+            creative pursuits from traditional techniques like pottery and
+            weaving to modern crafts like resin art and paper quilling.
+          </p>
+          <p>
+            Benefits of crafts include stress reduction, improved focus, and the
+            satisfaction of creating something beautiful with your own hands.
+            Perfect for beginners and experienced crafters alike.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies Grid -->
+    <section class="section bgLight">
+      <div class="container">
+        <h2 class="sectionTitle">Crafts Hobbies</h2>
+        <p class="sectionSubtitle">Browse all crafts-related hobbies</p>
+
+        <div class="hobbyGrid">
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Pottery"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Crafts</span>
+              <h3>Pottery Making</h3>
+              <p>Learn wheel throwing and hand-building techniques</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 1.2k learners</span>
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="pottery-making.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="pottery"
+                  data-title="Pottery Making"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://media.istockphoto.com/id/1060599978/photo/woman-hands-knitting-crochet-hobby-crafts-things-top-view-horizontal-composition.jpg?s=612x612&w=0&k=20&c=p85Xqf4hn6m_96lDwQWmA6OzHxwUE-_suLAWtrZBD0E="
+                alt="Knitting"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Crafts</span>
+              <h3>Knitting & Crochet</h3>
+              <p>Create cozy garments and accessories</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 980 learners</span>
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="#" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="knitting"
+                  data-title="Knitting & Crochet"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Painting"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Crafts</span>
+              <h3>Watercolor Painting</h3>
+              <p>Learn techniques for beautiful watercolor art</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 2.3k learners</span>
+                <span class="difficulty medium">Intermediate</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="#" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="painting"
+                  data-title="Watercolor Painting"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Woodworking"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Crafts</span>
+              <h3>Woodworking Basics</h3>
+              <p>Create functional items from wood</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 750 learners</span>
+                <span class="difficulty medium">Intermediate</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="#" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="woodworking"
+                  data-title="Woodworking Basics"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://t3.ftcdn.net/jpg/01/35/54/24/360_F_135542464_UX70WAQExYB0swsiww5aYz7ctFDI7nYS.jpg"
+                alt="Jewelry"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Crafts</span>
+              <h3>Jewelry Making</h3>
+              <p>Design and create your own accessories</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 1.1k learners</span>
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="#" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="jewelry"
+                  data-title="Jewelry Making"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Calligraphy"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Crafts</span>
+              <h3>Modern Calligraphy</h3>
+              <p>Learn beautiful handwriting techniques</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 890 learners</span>
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="#" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="calligraphy"
+                  data-title="Modern Calligraphy"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Community Posts -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">Crafts Community Posts</h2>
+        <p class="sectionSubtitle">See what crafters are sharing</p>
+
+        <div class="communityGrid">
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://media.istockphoto.com/id/1716691117/photo/female-business-owner-in-workshop-using-digital-tablet-and-holding-mobile-phone.jpg?s=612x612&w=0&k=20&c=ndkNsWL5_eGrCarDxRlheYiqxlaL5yqvgiOPCXXsToM="
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Elina</h4>
+                <span>2 days ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <p>
+                Just completed my first pottery project! The community tutorials
+                were super helpful.
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://media.istockphoto.com/id/1126452727/photo/ceramic-workshop.jpg?s=612x612&w=0&k=20&c=a3T1XOyTYgJ4yxLWQsnFuCOUcyFkcVUAL_yJdlBa4HM="
+                  alt="Pottery project"
+                />
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 42</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 8
+              </button>
+            </div>
+          </div>
+
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://media.istockphoto.com/id/613345156/photo/technology-was-a-huge-help-in-this-business.jpg?s=612x612&w=0&k=20&c=HRdAPW7FhZD9tpSvadtR6kUHRXZuX0GUJOhtrn8t9kM="
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Elon</h4>
+                <span>5 days ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <p>
+                Just finished knitting this scarf for winter! Used wool yarn
+                from local sheep farm.
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://media.istockphoto.com/id/1090315868/video/close-up-on-womans-hands-knitting.avif?s=640x640&k=20&c=rSOH0BhHRCqFPLh7j2VY34ug_wX0q2uIpDGwOOS6THc="
+                  alt="Knitting project"
+                />
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 67</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 15
+              </button>
+            </div>
+          </div>
+
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://media.istockphoto.com/id/1637789084/photo/portrait-of-young-male-carpenter-standing-in-the-wood-workshop.jpg?s=612x612&w=0&k=20&c=jaNQ33V39GabCRfaFvUF2YQ4_pBcP9Ik_RhJ5LOSKTA="
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Mr. Dhiraj</h4>
+                <span>1 week ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <p>
+                Anyone have tips for watercolor paper selection? Looking for
+                affordable options for beginners.
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://media.istockphoto.com/id/2166653756/photo/watercolor-painting-woman-artist-paints-autumn-theme-illustration-to-sketchbook.jpg?s=612x612&w=0&k=20&c=HmYsYV1WNx2gtoGVA_V4lo8sF1ob9CiCXqR1cVEdp98="
+                  alt="project"
+                />
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 24</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 11
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="centerBtn">
+          <a href="community.html" class="btnPrimary"
+            >View All Community Posts</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footerGrid">
+          <div class="footerCol">
+            <div class="footerLogo">
+              <i class="fas fa-hive"></i>
+              <span>Hobby Hive</span>
+            </div>
+            <p>
+              Discover, learn, and share your passions with a community of
+              like-minded hobbyists.
+            </p>
+            <div class="socialLinks">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footerCol">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="explore.html">All Hobbies</a></li>
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="community.html">Community</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="about.html#contact">Contact</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Newsletter</h3>
+            <p>Get weekly hobby inspiration and tips.</p>
+            <form class="newsletterForm">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit" class="btnPrimary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <p>
+            &copy; 2023 Hobby Hive. CT053-3-1 FDD Group Project. All rights
+            reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/categories-item.js"></script>
+  </body>
+</html>

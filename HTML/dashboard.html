@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | Hobby Hive</title>
+    <link rel="stylesheet" href="../CSS/dashboard.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navBar">
+      <div class="navContainer">
+        <div class="logo">
+          <a href="index.html">
+            <i class="fas fa-hive"></i>
+            <span>Hobby Hive</span>
+          </a>
+        </div>
+
+        <div class="navLinks" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="categories.html">Categories</a>
+          <a href="community.html">Community</a>
+          <a href="dashboard.html" class="active">Dashboard</a>
+
+          <!-- Mobile Auth Buttons -->
+          <div class="mobileAuthButtons" id="mobileAuthButtons">
+            <a href="login.html" class="btnSecondary btnMobileAuth">Logout</a>
+          </div>
+        </div>
+
+        <div class="navActions">
+          <a href="login.html" class="btnSecondary desktopAuth">Logout</a>
+          <button class="menuToggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Dashboard Main Layout -->
+    <div class="dashboardContainer">
+      <!-- Sidebar -->
+      <aside class="dashboardSidebar">
+        <div class="sidebarHeader">
+          <div class="userProfile">
+            <img src="../PHOTOS/nitish.jpg" alt="User" />
+            <div class="userDetails">
+              <h3>Nitish Kumar</h3>
+              <span class="userLevel">Pro Member</span>
+              <div class="userProgress">
+                <div class="progressBar">
+                  <div class="progressFill" style="width: 75%"></div>
+                </div>
+                <span>Level 7 - 75% to next level</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="sidebarNav">
+          <a href="#dashboard" class="sidebarLink active">
+            <i class="fas fa-home"></i>
+            <span>Dashboard Overview</span>
+          </a>
+          <a href="#analytics" class="sidebarLink">
+            <i class="fas fa-chart-line"></i>
+            <span>Activity Analytics</span>
+          </a>
+          <a href="#projects" class="sidebarLink">
+            <i class="fas fa-project-diagram"></i>
+            <span>My Projects</span>
+            <span class="badge">12</span>
+          </a>
+          <a href="#events" class="sidebarLink">
+            <i class="fas fa-calendar-alt"></i>
+            <span>Events & Workshops</span>
+            <span class="badge">3</span>
+          </a>
+          <a href="#achievements" class="sidebarLink">
+            <i class="fas fa-trophy"></i>
+            <span>Achievements</span>
+          </a>
+          <a href="#connections" class="sidebarLink">
+            <i class="fas fa-users"></i>
+            <span>Connections</span>
+            <span class="badge">48</span>
+          </a>
+          <a href="#saved" class="sidebarLink">
+            <i class="fas fa-bookmark"></i>
+            <span>Saved Content</span>
+          </a>
+          <a href="#settings" class="sidebarLink">
+            <i class="fas fa-cog"></i>
+            <span>Settings</span>
+          </a>
+        </nav>
+
+        <div class="sidebarFooter">
+          <div class="quickStats">
+            <div class="statItem">
+              <i class="fas fa-fire"></i>
+              <div>
+                <span class="statValue">28</span>
+                <span class="statLabel">Day Streak</span>
+              </div>
+            </div>
+            <div class="statItem">
+              <i class="fas fa-star"></i>
+              <div>
+                <span class="statValue">3,210</span>
+                <span class="statLabel">Points</span>
+              </div>
+            </div>
+          </div>
+          <div class="dailyChallenge">
+            <h4>Daily Challenge</h4>
+            <p>Share your latest project</p>
+            <div class="challengeProgress">
+              <div class="progressBar">
+                <div class="progressFill" style="width: 60%"></div>
+              </div>
+              <span>60% Complete</span>
+            </div>
+            <button class="btnSmall" id="completeChallenge">
+              <i class="fas fa-check"></i> Complete
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="dashboardContent">
+        <!-- Section 1: Dashboard Header & Quick Stats -->
+        <section class="dashboardHeader">
+          <div class="dashboardTitle">
+            <h1>Welcome back, Nitish!</h1>
+            <p>Here's what's happening in your Hobby Hive journey</p>
+          </div>
+          <div class="dashboardActions">
+            <button class="btnPrimary" id="newProjectBtn">
+              <i class="fas fa-plus"></i> New Project
+            </button>
+            <button class="btnSecondary" id="shareProgressBtn">
+              <i class="fas fa-share-alt"></i> Share Progress
+            </button>
+          </div>
+        </section>
+
+        <!-- Section 2: Quick Stats Cards -->
+        <section class="statsGrid">
+          <div class="statCard">
+            <div class="statIcon" style="background: rgba(244, 180, 0, 0.1)">
+              <i
+                class="fas fa-project-diagram"
+                style="color: var(--primary-color)"
+              ></i>
+            </div>
+            <div class="statInfo">
+              <h3>12</h3>
+              <p>Active Projects</p>
+            </div>
+            <span class="statTrend up">+2 this month</span>
+          </div>
+
+          <div class="statCard">
+            <div class="statIcon" style="background: rgba(76, 175, 80, 0.1)">
+              <i class="fas fa-users" style="color: #4caf50"></i>
+            </div>
+            <div class="statInfo">
+              <h3>48</h3>
+              <p>Connections</p>
+            </div>
+            <span class="statTrend up">+5 this week</span>
+          </div>
+
+          <div class="statCard">
+            <div class="statIcon" style="background: rgba(33, 150, 243, 0.1)">
+              <i class="fas fa-trophy" style="color: #2196f3"></i>
+            </div>
+            <div class="statInfo">
+              <h3>18</h3>
+              <p>Achievements</p>
+            </div>
+            <span class="statTrend up">+3 recently</span>
+          </div>
+
+          <div class="statCard">
+            <div class="statIcon" style="background: rgba(255, 111, 97, 0.1)">
+              <i
+                class="fas fa-calendar-alt"
+                style="color: var(--accent-color)"
+              ></i>
+            </div>
+            <div class="statInfo">
+              <h3>3</h3>
+              <p>Upcoming Events</p>
+            </div>
+            <span class="statTrend neutral">Next: June 15</span>
+          </div>
+        </section>
+
+        <!-- Section 3: Activity Chart & Time Tracking -->
+        <section class="chartSection">
+          <div class="sectionHeader">
+            <h2>Activity Overview</h2>
+            <div class="timeFilter">
+              <button class="timeFilterBtn active">Week</button>
+              <button class="timeFilterBtn">Month</button>
+              <button class="timeFilterBtn">Year</button>
+            </div>
+          </div>
+          <div class="chartContainer">
+            <canvas id="activityChart"></canvas>
+          </div>
+          <div class="timeTracking">
+            <h3><i class="fas fa-clock"></i> Time Tracking</h3>
+            <div class="timeStats">
+              <div class="timeStat">
+                <span class="timeValue">14h 30m</span>
+                <span class="timeLabel">This Week</span>
+              </div>
+              <div class="timeStat">
+                <span class="timeValue">62h 15m</span>
+                <span class="timeLabel">This Month</span>
+              </div>
+              <div class="timeStat">
+                <span class="timeValue">2.5h</span>
+                <span class="timeLabel">Avg/Day</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 4: Recent Projects -->
+        <section class="projectsSection">
+          <div class="sectionHeader">
+            <h2>Recent Projects</h2>
+            <a href="#" class="viewAll"
+              >View All <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="projectsGrid">
+            <div class="projectCard">
+              <div class="projectImage">
+                <img
+                  src="https://images.pexels.com/photos/28271468/pexels-photo-28271468.jpeg"
+                  alt="Pottery Project"
+                />
+                <span class="projectStatus inProgress">In Progress</span>
+              </div>
+              <div class="projectContent">
+                <h3>Ocean Wave Ceramic Bowl</h3>
+                <p>
+                  Creating a ceramic bowl with ocean wave patterns using blue
+                  glaze techniques
+                </p>
+                <div class="projectMeta">
+                  <span><i class="far fa-calendar"></i> Started: May 15</span>
+                  <span><i class="far fa-clock"></i> 65% Complete</span>
+                </div>
+                <div class="projectProgress">
+                  <div class="progressBar">
+                    <div class="progressFill" style="width: 65%"></div>
+                  </div>
+                  <span>65%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="projectCard">
+              <div class="projectImage">
+                <img
+                  src="https://images.pexels.com/photos/11112745/pexels-photo-11112745.jpeg"
+                  alt="Woodworking Project"
+                />
+                <span class="projectStatus completed">Completed</span>
+              </div>
+              <div class="projectContent">
+                <h3>Mid-Century Modern Desk</h3>
+                <p>
+                  DIY desk build using reclaimed wood and minimalist design
+                  principles
+                </p>
+                <div class="projectMeta">
+                  <span><i class="far fa-calendar"></i> Completed: May 28</span>
+                  <span><i class="fas fa-heart"></i> 203 likes</span>
+                </div>
+                <div class="projectActions">
+                  <button class="btnSmall">
+                    <i class="fas fa-share"></i> Share
+                  </button>
+                  <button class="btnSmall btnSecondary">
+                    <i class="fas fa-edit"></i> Update
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="projectCard">
+              <div class="projectImage">
+                <img
+                  src="https://images.pexels.com/photos/18587805/pexels-photo-18587805.jpeg"
+                  alt="Gardening Project"
+                />
+                <span class="projectStatus planning">Planning</span>
+              </div>
+              <div class="projectContent">
+                <h3>Vertical Herb Garden</h3>
+                <p>
+                  Space-saving vertical garden for apartment balcony with 12
+                  herb varieties
+                </p>
+                <div class="projectMeta">
+                  <span><i class="far fa-calendar"></i> Planning Stage</span>
+                  <span><i class="fas fa-list-check"></i> 8/15 tasks</span>
+                </div>
+                <div class="projectProgress">
+                  <div class="progressBar">
+                    <div class="progressFill" style="width: 53%"></div>
+                  </div>
+                  <span>53% planned</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 5: Goals & Milestones -->
+        <section class="goalsSection">
+          <div class="sectionHeader">
+            <h2>Goals & Milestones</h2>
+            <button class="btnSmall" id="addGoalBtn">
+              <i class="fas fa-plus"></i> Add Goal
+            </button>
+          </div>
+          <div class="goalsGrid">
+            <div class="goalCard">
+              <div class="goalHeader">
+                <h3><i class="fas fa-bullseye"></i> Master Pottery</h3>
+                <span class="goalDeadline">Due: Aug 30, 2024</span>
+              </div>
+              <p>
+                Complete advanced pottery course and create 5 complex pieces
+              </p>
+              <div class="goalProgress">
+                <div class="progressBar">
+                  <div class="progressFill" style="width: 70%"></div>
+                </div>
+                <span>70% Complete</span>
+              </div>
+              <div class="goalTasks">
+                <span><i class="fas fa-check-circle"></i> 7/10 tasks done</span>
+              </div>
+            </div>
+
+            <div class="goalCard">
+              <div class="goalHeader">
+                <h3><i class="fas fa-users"></i> Grow Network</h3>
+                <span class="goalDeadline">Due: Dec 31, 2024</span>
+              </div>
+              <p>Connect with 100+ hobbyists and join 3 community projects</p>
+              <div class="goalProgress">
+                <div class="progressBar">
+                  <div class="progressFill" style="width: 45%"></div>
+                </div>
+                <span>45% Complete</span>
+              </div>
+              <div class="goalTasks">
+                <span
+                  ><i class="fas fa-check-circle"></i> 48/100 connections</span
+                >
+              </div>
+            </div>
+
+            <div class="goalCard">
+              <div class="goalHeader">
+                <h3>
+                  <i class="fas fa-graduation-cap"></i> Skill Certification
+                </h3>
+                <span class="goalDeadline">Due: Oct 15, 2024</span>
+              </div>
+              <p>Complete woodworking certification and publish 3 tutorials</p>
+              <div class="goalProgress">
+                <div class="progressBar">
+                  <div class="progressFill" style="width: 30%"></div>
+                </div>
+                <span>30% Complete</span>
+              </div>
+              <div class="goalTasks">
+                <span
+                  ><i class="fas fa-check-circle"></i> 1/3 tutorials done</span
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 6: Upcoming Events -->
+        <section class="eventsSection">
+          <div class="sectionHeader">
+            <h2>Upcoming Events</h2>
+            <a href="#" class="viewAll"
+              >Browse Events <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="eventsList">
+            <div class="eventItem">
+              <div class="eventDate">
+                <span class="eventDay">15</span>
+                <span class="eventMonth">JUN</span>
+              </div>
+              <div class="eventDetails">
+                <h3>Beginner Photography Workshop</h3>
+                <p>
+                  <i class="fas fa-map-marker-alt"></i> Central Park, New York
+                </p>
+                <p><i class="far fa-clock"></i> 10:00 AM - 12:00 PM</p>
+                <span class="eventStatus registered">Registered</span>
+              </div>
+              <button class="btnSmall">View Details</button>
+            </div>
+
+            <div class="eventItem">
+              <div class="eventDate">
+                <span class="eventDay">22</span>
+                <span class="eventMonth">JUN</span>
+              </div>
+              <div class="eventDetails">
+                <h3>Pottery Hand-Building Class</h3>
+                <p>
+                  <i class="fas fa-map-marker-alt"></i> Community Arts Center
+                </p>
+                <p><i class="far fa-clock"></i> 2:00 PM - 5:00 PM</p>
+                <span class="eventStatus interested">Interested</span>
+              </div>
+              <button class="btnSmall">Register Now</button>
+            </div>
+
+            <div class="eventItem">
+              <div class="eventDate">
+                <span class="eventDay">29</span>
+                <span class="eventMonth">JUN</span>
+              </div>
+              <div class="eventDetails">
+                <h3>Urban Gardening Workshop</h3>
+                <p>
+                  <i class="fas fa-map-marker-alt"></i> Downtown Community
+                  Garden
+                </p>
+                <p><i class="far fa-clock"></i> 9:00 AM - 11:00 AM</p>
+                <span class="eventStatus available">Spots Available</span>
+              </div>
+              <button class="btnSmall">Learn More</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 7: Recent Activity -->
+        <section class="activitySection">
+          <div class="sectionHeader">
+            <h2>Recent Activity</h2>
+            <div class="activityFilter">
+              <select class="filterSelect">
+                <option>All Activity</option>
+                <option>Projects</option>
+                <option>Connections</option>
+                <option>Achievements</option>
+              </select>
+            </div>
+          </div>
+          <div class="activityFeed">
+            <div class="activityItem">
+              <div class="activityIcon">
+                <i class="fas fa-trophy"></i>
+              </div>
+              <div class="activityContent">
+                <h4>
+                  Earned "Master Potter" Badge
+                  <span class="activityTime">2 hours ago</span>
+                </h4>
+                <p>
+                  Completed 10 pottery projects and received 100+ community
+                  likes
+                </p>
+              </div>
+            </div>
+
+            <div class="activityItem">
+              <div class="activityIcon">
+                <i class="fas fa-user-plus"></i>
+              </div>
+              <div class="activityContent">
+                <h4>
+                  New Connection <span class="activityTime">5 hours ago</span>
+                </h4>
+                <p>You connected with David Park, a woodworking expert</p>
+              </div>
+            </div>
+
+            <div class="activityItem">
+              <div class="activityIcon">
+                <i class="fas fa-heart"></i>
+              </div>
+              <div class="activityContent">
+                <h4>
+                  Project Liked <span class="activityTime">Yesterday</span>
+                </h4>
+                <p>Alex Morgan liked your "Mid-Century Modern Desk" project</p>
+              </div>
+            </div>
+
+            <div class="activityItem">
+              <div class="activityIcon">
+                <i class="fas fa-comment"></i>
+              </div>
+              <div class="activityContent">
+                <h4>
+                  New Comment <span class="activityTime">2 days ago</span>
+                </h4>
+                <p>
+                  Jamie Rivera commented on your pottery tutorial: "Great
+                  technique!"
+                </p>
+              </div>
+            </div>
+
+            <div class="activityItem">
+              <div class="activityIcon">
+                <i class="fas fa-project-diagram"></i>
+              </div>
+              <div class="activityContent">
+                <h4>
+                  Project Milestone <span class="activityTime">3 days ago</span>
+                </h4>
+                <p>
+                  Reached 65% completion on "Ocean Wave Ceramic Bowl" project
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 8: Skill Progress -->
+        <section class="skillsSection">
+          <div class="sectionHeader">
+            <h2>Skill Development</h2>
+            <a href="#" class="viewAll"
+              >Track Progress <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="skillsGrid">
+            <div class="skillProgress">
+              <div class="skillHeader">
+                <h4>Pottery & Ceramics</h4>
+                <span>Advanced</span>
+              </div>
+              <div class="progressBar">
+                <div class="progressFill" style="width: 85%"></div>
+              </div>
+              <div class="skillStats">
+                <span>12 projects completed</span>
+                <span>85% mastery</span>
+              </div>
+            </div>
+
+            <div class="skillProgress">
+              <div class="skillHeader">
+                <h4>Woodworking</h4>
+                <span>Intermediate</span>
+              </div>
+              <div class="progressBar">
+                <div class="progressFill" style="width: 65%"></div>
+              </div>
+              <div class="skillStats">
+                <span>8 projects completed</span>
+                <span>65% mastery</span>
+              </div>
+            </div>
+
+            <div class="skillProgress">
+              <div class="skillHeader">
+                <h4>Gardening</h4>
+                <span>Intermediate</span>
+              </div>
+              <div class="progressBar">
+                <div class="progressFill" style="width: 60%"></div>
+              </div>
+              <div class="skillStats">
+                <span>6 projects completed</span>
+                <span>60% mastery</span>
+              </div>
+            </div>
+
+            <div class="skillProgress">
+              <div class="skillHeader">
+                <h4>Photography</h4>
+                <span>Beginner</span>
+              </div>
+              <div class="progressBar">
+                <div class="progressFill" style="width: 30%"></div>
+              </div>
+              <div class="skillStats">
+                <span>3 projects completed</span>
+                <span>30% mastery</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 9: Community Connections -->
+        <section class="connectionsSection">
+          <div class="sectionHeader">
+            <h2>Community Connections</h2>
+            <a href="#" class="viewAll"
+              >View All <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="connectionsGrid">
+            <div class="connectionCard">
+              <img
+                src="https://images.pexels.com/photos/23915302/pexels-photo-23915302.jpeg"
+                alt="User"
+              />
+              <h4>Mr. Nischal</h4>
+              <span>Gardening Expert</span>
+              <div class="connectionStats">
+                <span><i class="fas fa-project-diagram"></i> 24 projects</span>
+                <span><i class="fas fa-star"></i> 2,845 pts</span>
+              </div>
+              <button class="btnSmall">
+                <i class="fas fa-comment"></i> Message
+              </button>
+            </div>
+
+            <div class="connectionCard">
+              <img
+                src="https://images.pexels.com/photos/15930860/pexels-photo-15930860.jpeg"
+                alt="User"
+              />
+              <h4>Mr. Chandan</h4>
+              <span>Woodworking Master</span>
+              <div class="connectionStats">
+                <span><i class="fas fa-project-diagram"></i> 32 projects</span>
+                <span><i class="fas fa-star"></i> 1,980 pts</span>
+              </div>
+              <button class="btnSmall">
+                <i class="fas fa-comment"></i> Message
+              </button>
+            </div>
+
+            <div class="connectionCard">
+              <img
+                src="https://images.pexels.com/photos/18428661/pexels-photo-18428661.jpeg"
+                alt="User"
+              />
+              <h4>Miss Bipasha</h4>
+              <span>Photography Pro</span>
+              <div class="connectionStats">
+                <span><i class="fas fa-project-diagram"></i> 18 projects</span>
+                <span><i class="fas fa-star"></i> 2,120 pts</span>
+              </div>
+              <button class="btnSmall">
+                <i class="fas fa-comment"></i> Message
+              </button>
+            </div>
+
+            <div class="connectionCard">
+              <img
+                src="https://images.pexels.com/photos/19189135/pexels-photo-19189135.jpeg"
+                alt="User"
+              />
+              <h4>Mr. Divash</h4>
+              <span>DIY Innovator</span>
+              <div class="connectionStats">
+                <span><i class="fas fa-project-diagram"></i> 28 projects</span>
+                <span><i class="fas fa-star"></i> 2,540 pts</span>
+              </div>
+              <button class="btnSmall">
+                <i class="fas fa-user-plus"></i> Follow
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 10: Learning Resources -->
+        <section class="resourcesSection">
+          <div class="sectionHeader">
+            <h2>Recommended Resources</h2>
+            <a href="#" class="viewAll"
+              >Browse More <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="resourcesGrid">
+            <div class="resourceCard">
+              <div class="resourceIcon">
+                <i class="fas fa-video"></i>
+              </div>
+              <div class="resourceContent">
+                <h4>Advanced Pottery Techniques</h4>
+                <p>Master complex pottery methods with expert guidance</p>
+                <span class="resourceType">Video Course</span>
+              </div>
+              <button class="btnSmall">
+                <i class="fas fa-play"></i> Start
+              </button>
+            </div>
+
+            <div class="resourceCard">
+              <div class="resourceIcon">
+                <i class="fas fa-book"></i>
+              </div>
+              <div class="resourceContent">
+                <h4>Woodworking Handbook</h4>
+                <p>Complete guide to furniture making and wood finishing</p>
+                <span class="resourceType">E-Book</span>
+              </div>
+              <button class="btnSmall">
+                <i class="fas fa-download"></i> Download
+              </button>
+            </div>
+
+            <div class="resourceCard">
+              <div class="resourceIcon">
+                <i class="fas fa-file-alt"></i>
+              </div>
+              <div class="resourceContent">
+                <h4>Urban Gardening Guide</h4>
+                <p>Tips for maximizing small spaces and container gardening</p>
+                <span class="resourceType">PDF Guide</span>
+              </div>
+              <button class="btnSmall"><i class="fas fa-eye"></i> View</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 11: Quick Actions -->
+        <section class="quickActionsSection">
+          <h2>Quick Actions</h2>
+          <div class="actionsGrid">
+            <button class="actionBtn">
+              <i class="fas fa-calendar-plus"></i>
+              <span>Schedule Time</span>
+            </button>
+            <button class="actionBtn">
+              <i class="fas fa-file-upload"></i>
+              <span>Upload Project</span>
+            </button>
+            <button class="actionBtn">
+              <i class="fas fa-user-friends"></i>
+              <span>Find Mentor</span>
+            </button>
+            <button class="actionBtn">
+              <i class="fas fa-chart-bar"></i>
+              <span>View Reports</span>
+            </button>
+            <button class="actionBtn">
+              <i class="fas fa-camera"></i>
+              <span>Share Photos</span>
+            </button>
+            <button class="actionBtn">
+              <i class="fas fa-question-circle"></i>
+              <span>Get Help</span>
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footerGrid">
+          <div class="footerCol">
+            <div class="footerLogo">
+              <i class="fas fa-hive"></i>
+              <span>Hobby Hive</span>
+            </div>
+            <p>
+              Discover, learn, and share your passions with a community of
+              like-minded hobbyists.
+            </p>
+            <div class="socialLinks">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footerCol">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="explore.html">All Hobbies</a></li>
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="community.html">Community</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="about.html#contact">Contact</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Newsletter</h3>
+            <p>Get weekly hobby inspiration and tips.</p>
+            <form class="newsletterForm">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit" class="btnPrimary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <p>
+            &copy; 2023 Hobby Hive. CT053-3-1 FDD Group Project. All rights
+            reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/dashboard.js"></script>
+  </body>
+</html>

@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music | Hobby Hive</title>
+    <link rel="stylesheet" href="../CSS/categories-item.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navBar">
+      <div class="navContainer">
+        <div class="logo">
+          <a href="index.html">
+            <i class="fas fa-hive"></i>
+            <span>Hobby Hive</span>
+          </a>
+        </div>
+
+        <div class="navLinks" id="navLinks">
+          <a href="index.html" class="active">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="categories.html">Categories</a>
+          <a href="community.html">Community</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">About</a>
+
+          <!-- Mobile Auth Buttons (Hidden on desktop/tablet) -->
+          <div class="mobileAuthButtons" id="mobileAuthButtons">
+            <a href="login.html" class="btnSecondary btnMobileAuth">Login</a>
+            <a href="signup.html" class="btnPrimary btnMobileAuth">Sign Up</a>
+          </div>
+        </div>
+
+        <div class="navActions">
+          <a href="login.html" class="btnSecondary desktopAuth">Login</a>
+          <a href="signup.html" class="btnPrimary desktopAuth">Sign Up</a>
+          <button class="menuToggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Category Banner -->
+    <section
+      class="categoryBanner"
+      style="
+        background:
+          linear-gradient(rgba(31, 42, 68, 0.85), rgba(31, 42, 68, 0.9)),
+          url(&quot;https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80&quot;);
+      "
+    >
+      <div class="container">
+        <div class="bannerContent">
+          <h1>Music</h1>
+          <p>
+            Learn instruments, singing, music production, theory, and
+            appreciation. Connect with fellow musicians and discover your
+            musical potential.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Description -->
+    <section class="section">
+      <div class="container">
+        <div class="categoryDescription">
+          <h2 class="sectionTitle">About Music</h2>
+          <p>
+            Music is a universal language that includes playing instruments,
+            singing, composition, production, and appreciation. This category
+            covers everything from classical to contemporary music.
+          </p>
+          <p>
+            Benefits include stress reduction, improved cognitive function,
+            emotional expression, and social connection. Whether you're a
+            beginner or experienced musician, there's always something new to
+            learn.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies Grid -->
+    <section class="section bgLight">
+      <div class="container">
+        <h2 class="sectionTitle">Music Hobbies</h2>
+        <p class="sectionSubtitle">Browse all music-related hobbies</p>
+
+        <div class="hobbyGrid">
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Guitar"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Music</span>
+              <h3>Guitar for Beginners</h3>
+              <p>Learn chords, strumming patterns, and songs</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 3.4k learners</span>
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="hobby.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="guitar"
+                  data-title="Guitar for Beginners"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Piano"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Music</span>
+              <h3>Piano Fundamentals</h3>
+              <p>Learn scales, chords, and simple pieces</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 2.8k learners</span>
+                <span class="difficulty medium">Intermediate</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="hobby.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="piano"
+                  data-title="Piano Fundamentals"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Singing"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Music</span>
+              <h3>Vocal Training</h3>
+              <p>Improve your singing technique and range</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 1.9k learners</span>
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="hobby.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="singing"
+                  data-title="Vocal Training"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Music Production"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Music</span>
+              <h3>Music Production</h3>
+              <p>Learn DAWs, mixing, and mastering</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 2.2k learners</span>
+                <span class="difficulty hard">Advanced</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="hobby.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="production"
+                  data-title="Music Production"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Music Theory"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Music</span>
+              <h3>Music Theory Basics</h3>
+              <p>Understand scales, chords, and composition</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 1.5k learners</span>
+                <span class="difficulty medium">Intermediate</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="hobby.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="theory"
+                  data-title="Music Theory Basics"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hobbyCard">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Ukulele"
+              />
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Music</span>
+              <h3>Ukulele for Beginners</h3>
+              <p>Easy-to-learn instrument with cheerful sound</p>
+              <div class="hobbyMeta">
+                <span><i class="fas fa-user-friends"></i> 1.2k learners</span>
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyActions">
+                <a href="hobby.html" class="btnSmall">View Details</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="ukulele"
+                  data-title="Ukulele for Beginners"
+                >
+                  <i class="far fa-heart"></i> Add to Favorites
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Community Posts -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">Music Community Posts</h2>
+        <p class="sectionSubtitle">See what musicians are sharing</p>
+
+        <div class="communityGrid">
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://media.istockphoto.com/id/502130741/photo/music-from-the-heart.jpg?s=612x612&w=0&k=20&c=owJIEesKJ_kpkWjH3CuLFhHGKz288ChVNXFguCHKrPk="
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Mr. Dai</h4>
+                <span>2 days ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <p>
+                Just performed my first open mic night! Played three original
+                songs and got great feedback.
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  alt="Open mic performance"
+                />
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 92</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 24
+              </button>
+            </div>
+          </div>
+
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://media.istockphoto.com/id/1208843679/photo/caucasian-female-singer-portrait-isolated-on-purple-studio-background-in-neon-light.jpg?s=612x612&w=0&k=20&c=zQlDYsG6wPHPv5Gf8VEDGOE7YwV0--4ax-0M9J-yq6c="
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Subhadhra</h4>
+                <span>6 days ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <p>
+                Looking for a bass player for our indie rock band. We practice
+                every Tuesday evening.
+              </p>
+            </div>
+            <div class="communityImage">
+              <img
+                src="https://media.istockphoto.com/id/74075509/photo/portrait-of-a-rock-band.jpg?s=612x612&w=0&k=20&c=XX9NvoFTA1VCLov9Dj97fhPjxXZaywY40XagdOJmjHE="
+                alt="Guitar playing"
+              />
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 34</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 15
+              </button>
+            </div>
+          </div>
+
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://media.istockphoto.com/id/970498754/photo/portrait-of-handsome-attractive-singer-in-blue-pants-with-suspenders-and-black-glasses-singing.jpg?s=612x612&w=0&k=20&c=51S4fMkjxzT3aNH5zL1yirxPGkBVZRcGajzCUXHTPV8="
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Mr. Oli</h4>
+                <span>1 week ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <p>
+                Finally mastered that complicated guitar solo I've been
+                practicing for months!
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                  alt="Guitar playing"
+                />
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 117</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 38
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="centerBtn">
+          <a href="community.html" class="btnPrimary"
+            >View All Community Posts</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footerGrid">
+          <div class="footerCol">
+            <div class="footerLogo">
+              <i class="fas fa-hive"></i>
+              <span>Hobby Hive</span>
+            </div>
+            <p>
+              Discover, learn, and share your passions with a community of
+              like-minded hobbyists.
+            </p>
+            <div class="socialLinks">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footerCol">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="explore.html">All Hobbies</a></li>
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="community.html">Community</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="about.html#contact">Contact</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Newsletter</h3>
+            <p>Get weekly hobby inspiration and tips.</p>
+            <form class="newsletterForm">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit" class="btnPrimary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <p>
+            &copy; 2023 Hobby Hive. CT053-3-1 FDD Group Project. All rights
+            reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/categories-item.js"></script>
+  </body>
+</html>

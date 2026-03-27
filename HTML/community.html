@@ -1,0 +1,1135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Community | Hobby Hive</title>
+    <link rel="stylesheet" href="../CSS/community.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navBar">
+      <div class="navContainer">
+        <div class="logo">
+          <a href="index.html">
+            <i class="fas fa-hive"></i>
+            <span>Hobby Hive</span>
+          </a>
+        </div>
+
+        <div class="navLinks" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="categories.html">Categories</a>
+          <a href="community.html" class="active">Community</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">About</a>
+
+          <!-- Mobile Auth Buttons (Hidden on desktop/tablet) -->
+          <div class="mobileAuthButtons" id="mobileAuthButtons">
+            <a href="login.html" class="btnSecondary btnMobileAuth">Login</a>
+            <a href="signup.html" class="btnPrimary btnMobileAuth">Sign Up</a>
+          </div>
+        </div>
+
+        <div class="navActions">
+          <a href="login.html" class="btnSecondary desktopAuth">Login</a>
+          <a href="signup.html" class="btnPrimary desktopAuth">Sign Up</a>
+          <button class="menuToggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Community Hero -->
+    <section class="exploreHero">
+      <div class="container">
+        <h1>Community Hub</h1>
+        <p>
+          Connect with fellow hobbyists, share your projects, ask questions, and
+          find inspiration
+        </p>
+        <div class="heroStats">
+          <div class="stat">
+            <span class="statNumber">12,847</span>
+            <span class="statLabel">Active Members</span>
+          </div>
+          <div class="stat">
+            <span class="statNumber">3,241</span>
+            <span class="statLabel">Projects Shared</span>
+          </div>
+          <div class="stat">
+            <span class="statNumber">589</span>
+            <span class="statLabel">Events Hosted</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Leaderboard -->
+    <section class="section bgLight">
+      <div class="container">
+        <h2 class="sectionTitle">Community Leaderboard</h2>
+        <p class="sectionSubtitle">Our top contributors this month</p>
+
+        <div class="leaderboardContainer">
+          <div class="leaderboardTabs">
+            <button class="leaderboardTab active" data-tab="overall">
+              Overall
+            </button>
+            <button class="leaderboardTab" data-tab="creativity">
+              Creativity
+            </button>
+            <button class="leaderboardTab" data-tab="helpfulness">
+              Helpfulness
+            </button>
+            <button class="leaderboardTab" data-tab="engagement">
+              Engagement
+            </button>
+          </div>
+
+          <div class="leaderboardContent" id="overallTab">
+            <div class="leaderboardTopThree">
+              <div class="leaderboardPodium second">
+                <div class="podiumPlace">2</div>
+                <div class="podiumAvatar">
+                  <img
+                    src="https://media.istockphoto.com/id/155360113/photo/portrait-of-a-smiling-man.jpg?s=612x612&w=0&k=20&c=YvJ05sy8YFjv1DbNnBGL9QfPIofQXF2i2O1bCC7VvbA="
+                    alt="User"
+                  />
+                  <div class="crown"><i class="fas fa-crown"></i></div>
+                </div>
+                <h4>Romio Khanna</h4>
+                <span class="userPoints">2,845 points</span>
+                <div class="userBadges">
+                  <span class="badge"
+                    ><i class="fas fa-medal"></i> Master Crafter</span
+                  >
+                  <span class="badge"
+                    ><i class="fas fa-fire"></i> 28-day streak</span
+                  >
+                </div>
+              </div>
+
+              <div class="leaderboardPodium first">
+                <div class="podiumPlace">1</div>
+                <div class="podiumAvatar">
+                  <img
+                    src="https://media.istockphoto.com/id/1496615764/photo/cheerful-young-woman-with-eyeglasses-smiling-and-looking-at-camera.jpg?s=612x612&w=0&k=20&c=eDxzx-aKKwLr5KkWEkotX03iVIRCjurbKQVd_KZQoy8="
+                    alt="User"
+                  />
+                  <div class="crown"><i class="fas fa-crown"></i></div>
+                </div>
+                <h4>Samairaa Ahuja</h4>
+                <span class="userPoints">3,210 points</span>
+                <div class="userBadges">
+                  <span class="badge"
+                    ><i class="fas fa-star"></i> Community Star</span
+                  >
+                  <span class="badge"
+                    ><i class="fas fa-seedling"></i> Mentor</span
+                  >
+                </div>
+              </div>
+
+              <div class="leaderboardPodium third">
+                <div class="podiumPlace">3</div>
+                <div class="podiumAvatar">
+                  <img
+                    src="https://media.istockphoto.com/id/820905092/photo/a-young-and-handsome-man-looking-to-camera.jpg?s=612x612&w=0&k=20&c=2DDXISZbKCMuACar6TUWYJtbEVA7SL7J8fvFNe_JXGg="
+                    alt="User"
+                  />
+                  <div class="crown"><i class="fas fa-crown"></i></div>
+                </div>
+                <h4>Marco Lee</h4>
+                <span class="userPoints">2,540 points</span>
+                <div class="userBadges">
+                  <span class="badge"
+                    ><i class="fas fa-lightbulb"></i> Innovator</span
+                  >
+                  <span class="badge"
+                    ><i class="fas fa-comments"></i> Top Helper</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="leaderboardList">
+              <div class="leaderboardItem">
+                <span class="leaderboardRank">4</span>
+                <img
+                  src="https://media.istockphoto.com/id/1927073596/photo/young-professional-walks-looking-back-with-a-broad-smile.jpg?s=612x612&w=0&k=20&c=AEkmy7V3_Piq98c8Y2c4si3zMnhyRBZY6A_q2zwt1Zw="
+                  alt="User"
+                  class="leaderboardAvatar"
+                />
+                <div class="leaderboardUserInfo">
+                  <h4>sunny Rivera</h4>
+                  <span>Photography Enthusiast</span>
+                </div>
+                <span class="leaderboardScore">2,120 points</span>
+                <button class="btnSmall followBtn">Follow</button>
+              </div>
+
+              <div class="leaderboardItem">
+                <span class="leaderboardRank">5</span>
+                <img
+                  src="https://media.istockphoto.com/id/468993631/photo/enjoying-the-finer-things.jpg?s=612x612&w=0&k=20&c=kVTwwwrbsL5xtC-HubGrN2113hHwc_xL3L9kSRzMgyM="
+                  alt="User"
+                  class="leaderboardAvatar"
+                />
+                <div class="leaderboardUserInfo">
+                  <h4>David Park</h4>
+                  <span>Woodworking Expert</span>
+                </div>
+                <span class="leaderboardScore">1,980 points</span>
+                <button class="btnSmall followBtn">Follow</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Carousel -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">Featured Community Projects</h2>
+        <p class="sectionSubtitle">
+          Showcasing exceptional work from our talented members
+        </p>
+
+        <div class="projectsCarousel">
+          <button class="carouselBtn carouselPrev">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button class="carouselBtn carouselNext">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+
+          <div class="carouselContainer">
+            <div class="carouselTrack">
+              <div class="projectSlide active">
+                <div class="projectImage">
+                  <img
+                    src="https://images.squarespace-cdn.com/content/v1/643aaf11668dcf4c0b9a6712/400e66ac-686d-4126-868c-4b50b54dc162/handmade-pottery-atlanta.jpg"
+                    alt="Handmade Ceramics"
+                  />
+                  <div class="projectOverlay">
+                    <span class="projectCategory">Pottery</span>
+                    <span class="projectLikes"
+                      ><i class="fas fa-heart"></i> 156</span
+                    >
+                  </div>
+                </div>
+                <div class="projectInfo">
+                  <h3>Handmade Ceramics Collection</h3>
+                  <p>
+                    A complete set of handmade ceramic tableware created using
+                    traditional wheel techniques with modern designs.
+                  </p>
+                  <div class="projectAuthor">
+                    <span>By Sarah Mukharjee</span>
+                  </div>
+                  <a href="#" class="btnSmall">View Project</a>
+                </div>
+              </div>
+
+              <div class="projectSlide">
+                <div class="projectImage">
+                  <img
+                    src="https://images.pexels.com/photos/4172381/pexels-photo-4172381.jpeg"
+                    alt="DIY Furniture"
+                  />
+                  <div class="projectOverlay">
+                    <span class="projectCategory">Woodworking</span>
+                    <span class="projectLikes"
+                      ><i class="fas fa-heart"></i> 203</span
+                    >
+                  </div>
+                </div>
+                <div class="projectInfo">
+                  <h3>Mid-Century Modern Desk</h3>
+                  <p>
+                    Complete DIY guide to building a stunning mid-century modern
+                    desk using reclaimed wood and minimalist design principles.
+                  </p>
+                  <div class="projectAuthor">
+                    <span>By David smith</span>
+                  </div>
+                  <a href="#" class="btnSmall">View Project</a>
+                </div>
+              </div>
+
+              <div class="projectSlide">
+                <div class="projectImage">
+                  <img
+                    src="https://images.pexels.com/photos/15099135/pexels-photo-15099135.jpeg"
+                    alt="Urban Garden"
+                  />
+                  <div class="projectOverlay">
+                    <span class="projectCategory">Gardening</span>
+                    <span class="projectLikes"
+                      ><i class="fas fa-heart"></i> 127</span
+                    >
+                  </div>
+                </div>
+                <div class="projectInfo">
+                  <h3>Vertical Urban Garden</h3>
+                  <p>
+                    Space-saving vertical garden system for apartment balconies,
+                    featuring a self-watering mechanism and 20+ plant varieties.
+                  </p>
+                  <div class="projectAuthor">
+                    <span>By Deepak Morgan</span>
+                  </div>
+                  <a href="#" class="btnSmall">View Project</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carouselIndicators">
+            <span class="indicator active"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Content -->
+    <section class="section bgLight">
+      <div class="container">
+        <div class="communityHeader">
+          <h2 class="sectionTitle">Community Posts</h2>
+          <button class="btnPrimary" id="addPostBtn">
+            <i class="fas fa-plus"></i> Add New Post
+          </button>
+        </div>
+
+        <div class="communityFilters">
+          <button class="communityFilter active">Recent Posts</button>
+          <button class="communityFilter">Popular</button>
+          <button class="communityFilter">Events</button>
+          <button class="communityFilter">Tutorials</button>
+          <button class="communityFilter">Questions</button>
+        </div>
+
+        <!-- Community Posts Grid -->
+        <div class="communityGrid">
+          <!-- Post 1 -->
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://cdn.pixabay.com/photo/2013/11/02/03/19/girl-204327_1280.jpg"
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Dibanshi</h4>
+                <span>2 hours ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <h3>My First Pottery Project!</h3>
+              <p>
+                Just completed my first pottery wheel project! It's not perfect,
+                but I'm so proud of it. The community tutorials were super
+                helpful.
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://images.pexels.com/photos/6693559/pexels-photo-6693559.jpeg"
+                  alt="Pottery project"
+                />
+              </div>
+              <div class="postTags">
+                <span class="postTag">Crafts</span>
+                <span class="postTag">Pottery</span>
+                <span class="postTag">Beginner</span>
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 42</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 8
+              </button>
+              <a href="#" class="readMoreBtn">Read More</a>
+            </div>
+          </div>
+
+          <!-- Post 2 -->
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://images.unsplash.com/photo-1537314258490-7f581ad90fd4?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YW1lcmljYW4lMjBib3l8ZW58MHx8MHx8fDA%3D"
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Siddharth</h4>
+                <span>5 hours ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <h3>Photography Workshop This Saturday!</h3>
+              <p>
+                Hosting a beginner's photography workshop this Saturday at
+                Central Park. We'll cover basics of composition, lighting, and
+                camera settings. Free to join!
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://images.pexels.com/photos/12165822/pexels-photo-12165822.jpeg"
+                  alt="Pottery project"
+                />
+              </div>
+              <div class="postTags">
+                <span class="postTag">Photography</span>
+                <span class="postTag">Workshop</span>
+                <span class="postTag">Events</span>
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 67</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 15
+              </button>
+              <a href="#" class="readMoreBtn">Read More</a>
+            </div>
+          </div>
+
+          <!-- Post 3 -->
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1665663927708-e3287b105c44?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8YW1lcmljYW4lMjB3b21hbnxlbnwwfHwwfHx8MA%3D%3D"
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Riyana</h4>
+                <span>1 day ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <h3>DIY Bookshelf Project Complete!</h3>
+              <p>
+                My DIY bookshelf project is complete! Used reclaimed wood from
+                an old barn. Saved about $200 compared to buying new.
+                Step-by-step tutorial in comments.
+              </p>
+              <div class="communityImage">
+                <img
+                  src="https://images.pexels.com/photos/7692816/pexels-photo-7692816.jpeg"
+                  alt="DIY bookshelf"
+                />
+              </div>
+              <div class="postTags">
+                <span class="postTag">DIY</span>
+                <span class="postTag">Woodworking</span>
+                <span class="postTag">Home Improvement</span>
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 89</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 22
+              </button>
+              <a href="#" class="readMoreBtn">Read More</a>
+            </div>
+          </div>
+
+          <!-- Post 4 -->
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://cdn.pixabay.com/photo/2023/04/28/07/16/man-7956041_1280.jpg"
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Ranjeet</h4>
+                <span>2 days ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <h3>Beginner Guitar Tips Needed</h3>
+              <p>
+                Just started learning guitar last week. My fingers are sore and
+                chords sound terrible. Any tips for getting past this beginner
+                stage?
+              </p>
+              <div class="postTags">
+                <span class="postTag">Music</span>
+                <span class="postTag">Guitar</span>
+                <span class="postTag">Beginner</span>
+                <span class="postTag">Help</span>
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 34</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 28
+              </button>
+              <a href="#" class="readMoreBtn">Read More</a>
+            </div>
+          </div>
+
+          <!-- Post 5 -->
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://st.depositphotos.com/1011643/1248/i/450/depositphotos_12485587-stock-photo-young-indian-businesswoman-in-office.jpg"
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Ridhima</h4>
+                <span>3 days ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <h3>Knitting Patterns for Beginners</h3>
+              <p>
+                Compiled a list of my favorite beginner knitting patterns that
+                helped me learn. From scarves to simple hats. What are your
+                favorite beginner projects?
+              </p>
+              <div class="postTags">
+                <span class="postTag">Crafts</span>
+                <span class="postTag">Knitting</span>
+                <span class="postTag">Tutorial</span>
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 76</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 19
+              </button>
+              <a href="#" class="readMoreBtn">Read More</a>
+            </div>
+          </div>
+
+          <!-- Post 6 -->
+          <div class="communityCard">
+            <div class="communityHeader">
+              <img
+                src="https://static.vecteezy.com/system/resources/thumbnails/005/346/410/small/close-up-portrait-of-smiling-handsome-young-caucasian-man-face-looking-at-camera-on-isolated-light-gray-studio-background-photo.jpg"
+                alt="User"
+                class="userAvatar"
+              />
+              <div class="userInfo">
+                <h4>Gyanendra</h4>
+                <span>4 days ago</span>
+              </div>
+            </div>
+            <div class="communityContent">
+              <h3>Tabletop RPG Group Forming</h3>
+              <p>
+                Looking for 2-3 more players for a beginner-friendly Dungeons &
+                Dragons campaign. We'll meet bi-weekly starting next month. New
+                players welcome!
+              </p>
+              <div class="postTags">
+                <span class="postTag">Games</span>
+                <span class="postTag">D&D</span>
+                <span class="postTag">Social</span>
+              </div>
+            </div>
+            <div class="communityActions">
+              <button class="likeBtn"><i class="far fa-heart"></i> 52</button>
+              <button class="commentBtn">
+                <i class="far fa-comment"></i> 31
+              </button>
+              <a href="#" class="readMoreBtn">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+          <button class="paginationBtn" disabled>
+            <i class="fas fa-chevron-left"></i> Previous
+          </button>
+          <div class="pageNumbers">
+            <span class="pageActive">1</span>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <span>...</span>
+            <a href="#">8</a>
+          </div>
+          <button class="paginationBtn">
+            Next <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Activity Feed -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">Live Community Activity</h2>
+        <p class="sectionSubtitle">See what members are doing right now</p>
+
+        <div class="activityContainer">
+          <div class="activityHeader">
+            <div class="activityStats">
+              <i class="fas fa-users"></i>
+              <span>48 members online now</span>
+            </div>
+            <button class="btnSecondary" id="refreshActivity">
+              <i class="fas fa-sync-alt"></i> Refresh
+            </button>
+          </div>
+
+          <div class="activityFeed">
+            <div class="activityItem">
+              <div class="activityAvatar">
+                <img
+                  src="https://images.pexels.com/photos/27992044/pexels-photo-27992044.jpeg"
+                  alt="User"
+                />
+                <span class="activityStatus online"></span>
+              </div>
+              <div class="activityContent">
+                <h4>Pooja Bhatta <span class="activityTime">just now</span></h4>
+                <p>Started a new pottery project: "Ocean Wave Ceramic Bowl"</p>
+                <div class="activityActions">
+                  <button class="activityBtn">
+                    <i class="far fa-heart"></i> Like
+                  </button>
+                  <button class="activityBtn">
+                    <i class="far fa-comment"></i> Comment
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="activityItem">
+              <div class="activityAvatar">
+                <img
+                  src="https://images.pexels.com/photos/9558756/pexels-photo-9558756.jpeg"
+                  alt="User"
+                />
+                <span class="activityStatus online"></span>
+              </div>
+              <div class="activityContent">
+                <h4>
+                  Ramesh Sahu <span class="activityTime">2 minutes ago</span>
+                </h4>
+                <p>
+                  Commented on "Beginner Guitar Tips Needed": "Try using lighter
+                  gauge strings at first!"
+                </p>
+                <div class="activityActions">
+                  <button class="activityBtn">
+                    <i class="far fa-heart"></i> Like
+                  </button>
+                  <button class="activityBtn">
+                    <i class="far fa-comment"></i> Reply
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="activityItem">
+              <div class="activityAvatar">
+                <img
+                  src="https://images.pexels.com/photos/4883435/pexels-photo-4883435.jpeg"
+                  alt="User"
+                />
+                <span class="activityStatus away"></span>
+              </div>
+              <div class="activityContent">
+                <h4>
+                  Varun David <span class="activityTime">5 minutes ago</span>
+                </h4>
+                <p>
+                  Uploaded new project photos: "Mid-Century Modern Desk - Final
+                  Build"
+                </p>
+                <div class="activityActions">
+                  <button class="activityBtn">
+                    <i class="far fa-heart"></i> Like
+                  </button>
+                  <button class="activityBtn">
+                    <i class="far fa-comment"></i> Comment
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="activityItem">
+              <div class="activityAvatar">
+                <img
+                  src="https://images.pexels.com/photos/28263517/pexels-photo-28263517.jpeg"
+                  alt="User"
+                />
+                <span class="activityStatus online"></span>
+              </div>
+              <div class="activityContent">
+                <h4>
+                  Riva Mahatta <span class="activityTime">12 minutes ago</span>
+                </h4>
+                <p>Joined the "Urban Photography Challenge" event</p>
+                <div class="activityActions">
+                  <button class="activityBtn">
+                    <i class="far fa-heart"></i> Like
+                  </button>
+                  <button class="activityBtn">
+                    <i class="fas fa-user-plus"></i> Follow
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="activityFooter">
+            <button class="btnPrimary" id="joinActivity">
+              <i class="fas fa-plus"></i> Share Your Activity
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW SECTION 4: Skill Exchange Hub -->
+    <section class="section bgLight">
+      <div class="container">
+        <h2 class="sectionTitle">Skill Exchange Hub</h2>
+        <p class="sectionSubtitle">
+          Teach what you know, learn what you don't. Connect with members for
+          skill sharing
+        </p>
+
+        <div class="skillHub">
+          <div class="skillCategories">
+            <div class="skillCategory active" data-category="all">
+              <i class="fas fa-globe"></i>
+              <span>All Skills</span>
+            </div>
+            <div class="skillCategory" data-category="teach">
+              <i class="fas fa-chalkboard-teacher"></i>
+              <span>Offering to Teach</span>
+            </div>
+            <div class="skillCategory" data-category="learn">
+              <i class="fas fa-graduation-cap"></i>
+              <span>Looking to Learn</span>
+            </div>
+          </div>
+
+          <div class="skillGrid">
+            <div class="skillCard" data-type="teach">
+              <div class="skillHeader">
+                <img
+                  src="https://images.pexels.com/photos/7497419/pexels-photo-7497419.jpeg"
+                  alt="User"
+                />
+                <div class="skillUserInfo">
+                  <h4>Sonu</h4>
+                  <span>Offering to teach</span>
+                </div>
+                <span class="skillTag teach">Teach</span>
+              </div>
+              <div class="skillContent">
+                <h3>Pottery Wheel Basics</h3>
+                <p>
+                  I can teach centering, pulling, and basic forms on the pottery
+                  wheel. Perfect for beginners!
+                </p>
+                <div class="skillDetails">
+                  <span><i class="fas fa-clock"></i> 2 sessions</span>
+                  <span
+                    ><i class="fas fa-users"></i> 1-on-1 or small group</span
+                  >
+                  <span
+                    ><i class="fas fa-map-marker-alt"></i> Online or NYC</span
+                  >
+                </div>
+              </div>
+              <div class="skillActions">
+                <button class="btnSmall skillContactBtn">
+                  Contact to Learn
+                </button>
+                <span class="skillStatus">3 spots left</span>
+              </div>
+            </div>
+
+            <div class="skillCard" data-type="learn">
+              <div class="skillHeader">
+                <img
+                  src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg"
+                  alt="User"
+                />
+                <div class="skillUserInfo">
+                  <h4>David</h4>
+                  <span>Looking to learn</span>
+                </div>
+                <span class="skillTag learn">Learn</span>
+              </div>
+              <div class="skillContent">
+                <h3>Oil Painting Techniques</h3>
+                <p>
+                  Want to learn basic oil painting, color mixing, and brush
+                  techniques. Complete beginner here!
+                </p>
+                <div class="skillDetails">
+                  <span><i class="fas fa-clock"></i> Flexible schedule</span>
+                  <span
+                    ><i class="fas fa-exchange-alt"></i> Can trade woodworking
+                    lessons</span
+                  >
+                </div>
+              </div>
+              <div class="skillActions">
+                <button class="btnSmall skillContactBtn">Offer to Teach</button>
+                <span class="skillStatus">Open for exchange</span>
+              </div>
+            </div>
+
+            <div class="skillCard" data-type="teach">
+              <div class="skillHeader">
+                <img
+                  src="https://images.pexels.com/photos/20709194/pexels-photo-20709194.jpeg"
+                  alt="User"
+                />
+                <div class="skillUserInfo">
+                  <h4>Alex</h4>
+                  <span>Offering to teach</span>
+                </div>
+                <span class="skillTag teach">Teach</span>
+              </div>
+              <div class="skillContent">
+                <h3>Gardening & Plant Care</h3>
+                <p>
+                  I can teach urban gardening, plant propagation, and organic
+                  pest control methods.
+                </p>
+                <div class="skillDetails">
+                  <span><i class="fas fa-clock"></i> 4 sessions</span>
+                  <span><i class="fas fa-users"></i> Group workshops</span>
+                  <span
+                    ><i class="fas fa-map-marker-alt"></i> Chicago area</span
+                  >
+                </div>
+              </div>
+              <div class="skillActions">
+                <button class="btnSmall skillContactBtn">
+                  Contact to Learn
+                </button>
+                <span class="skillStatus">Next workshop: June 25</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skillHubCTA">
+            <h3>Have a skill to share or want to learn something new?</h3>
+            <p>
+              Join our skill exchange community and connect with members who can
+              help you grow
+            </p>
+            <button class="btnPrimary" id="addSkillBtn">
+              <i class="fas fa-plus-circle"></i> Add Your Skill Listing
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workshops/Events Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">Upcoming Workshops & Events</h2>
+        <p class="sectionSubtitle">
+          Join live events and workshops in your area
+        </p>
+
+        <div class="eventsGrid">
+          <div class="eventCard">
+            <div class="eventDate">
+              <span class="eventDay">15</span>
+              <span class="eventMonth">JUN</span>
+            </div>
+            <div class="eventContent">
+              <h3>Beginner Photography Workshop</h3>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> Central Park, New York
+              </p>
+              <p><i class="far fa-clock"></i> 10:00 AM - 12:00 PM</p>
+              <p>
+                Learn photography basics with professional photographer
+                Mr.Tarak.
+              </p>
+              <button class="btnSmall">Register Now</button>
+            </div>
+          </div>
+
+          <div class="eventCard">
+            <div class="eventDate">
+              <span class="eventDay">22</span>
+              <span class="eventMonth">JUN</span>
+            </div>
+            <div class="eventContent">
+              <h3>Pottery Hand-Building Class</h3>
+              <p><i class="fas fa-map-marker-alt"></i> Community Arts Center</p>
+              <p><i class="far fa-clock"></i> 2:00 PM - 5:00 PM</p>
+              <p>
+                Learn pinch, coil, and slab techniques for creating pottery
+                without a wheel.
+              </p>
+              <button class="btnSmall">Register Now</button>
+            </div>
+          </div>
+
+          <div class="eventCard">
+            <div class="eventDate">
+              <span class="eventDay">29</span>
+              <span class="eventMonth">JUN</span>
+            </div>
+            <div class="eventContent">
+              <h3>Urban Gardening Workshop</h3>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> Downtown Community Garden
+              </p>
+              <p><i class="far fa-clock"></i> 9:00 AM - 11:00 AM</p>
+              <p>
+                Learn how to grow vegetables and herbs in small urban spaces.
+              </p>
+              <button class="btnSmall">Register Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footerGrid">
+          <div class="footerCol">
+            <div class="footerLogo">
+              <i class="fas fa-hive"></i>
+              <span>Hobby Hive</span>
+            </div>
+            <p>
+              Discover, learn, and share your passions with a community of
+              like-minded hobbyists.
+            </p>
+            <div class="socialLinks">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footerCol">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="explore.html">All Hobbies</a></li>
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="community.html">Community</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="about.html#contact">Contact</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Newsletter</h3>
+            <p>Get weekly hobby inspiration and tips.</p>
+            <form class="newsletterForm">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit" class="btnPrimary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <p>
+            &copy; 2023 Hobby Hive. CT053-3-1 FDD Group Project. All rights
+            reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Add Post Modal -->
+    <div class="modal" id="postModal">
+      <div class="modalContent">
+        <button class="closeModal" id="closeModal">
+          <i class="fas fa-times"></i>
+        </button>
+        <h2>Create New Post</h2>
+        <form id="postForm">
+          <div class="formGroup">
+            <label class="formLabel" for="postTitle">Post Title</label>
+            <input
+              type="text"
+              id="postTitle"
+              class="formInput"
+              placeholder="What's your post about?"
+              required
+            />
+          </div>
+
+          <div class="formGroup">
+            <label class="formLabel" for="postContent">Post Content</label>
+            <textarea
+              id="postContent"
+              class="formTextarea"
+              placeholder="Share your thoughts, projects, or questions..."
+              rows="6"
+              required
+            ></textarea>
+          </div>
+
+          <div class="formGroup">
+            <label class="formLabel" for="postTags"
+              >Tags (comma separated)</label
+            >
+            <input
+              type="text"
+              id="postTags"
+              class="formInput"
+              placeholder="e.g. crafts, pottery, beginner"
+            />
+          </div>
+
+          <div class="formGroup">
+            <label class="formLabel">Add Image (Optional)</label>
+            <div class="fileUpload">
+              <input type="file" id="postImage" accept="image/*" />
+              <label for="postImage" class="btnSecondary">
+                <i class="fas fa-upload"></i> Choose File
+              </label>
+              <span id="fileName">No file chosen</span>
+            </div>
+          </div>
+
+          <button type="submit" class="btnPrimary btnLarge">
+            Publish Post
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Add Skill Modal -->
+    <div class="modal" id="skillModal">
+      <div class="modalContent">
+        <button class="closeModal" id="closeSkillModal">
+          <i class="fas fa-times"></i>
+        </button>
+        <h2>Add Skill Listing</h2>
+        <form id="skillForm">
+          <div class="formGroup">
+            <label class="formLabel">I want to:</label>
+            <div class="skillTypeSelection">
+              <label class="skillTypeOption">
+                <input type="radio" name="skillType" value="teach" checked />
+                <div class="skillTypeCard">
+                  <i class="fas fa-chalkboard-teacher"></i>
+                  <h4>Teach a Skill</h4>
+                  <p>Share your expertise with others</p>
+                </div>
+              </label>
+              <label class="skillTypeOption">
+                <input type="radio" name="skillType" value="learn" />
+                <div class="skillTypeCard">
+                  <i class="fas fa-graduation-cap"></i>
+                  <h4>Learn a Skill</h4>
+                  <p>Find someone to teach you</p>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="formGroup">
+            <label class="formLabel" for="skillTitle">Skill Title</label>
+            <input
+              type="text"
+              id="skillTitle"
+              class="formInput"
+              placeholder="e.g., Pottery Wheel Basics or Oil Painting Lessons"
+              required
+            />
+          </div>
+
+          <div class="formGroup">
+            <label class="formLabel" for="skillDescription">Description</label>
+            <textarea
+              id="skillDescription"
+              class="formTextarea"
+              placeholder="Describe what you can teach or what you want to learn..."
+              rows="4"
+              required
+            ></textarea>
+          </div>
+
+          <div class="formGroup">
+            <label class="formLabel" for="skillCategory">Skill Category</label>
+            <select id="skillCategory" class="formInput" required>
+              <option value="">Select a category</option>
+              <option value="arts">Arts & Crafts</option>
+              <option value="music">Music</option>
+              <option value="tech">Technology</option>
+              <option value="diy">DIY & Home</option>
+              <option value="cooking">Cooking</option>
+              <option value="gardening">Gardening</option>
+              <option value="sports">Sports & Fitness</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="formGroup">
+            <label class="formLabel">Session Details</label>
+            <div class="formRow">
+              <div class="formCol">
+                <input
+                  type="number"
+                  id="sessionCount"
+                  class="formInput"
+                  placeholder="Number of sessions"
+                  min="1"
+                />
+              </div>
+              <div class="formCol">
+                <select id="sessionType" class="formInput">
+                  <option value="">Session type</option>
+                  <option value="online">Online</option>
+                  <option value="in-person">In Person</option>
+                  <option value="both">Both</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btnPrimary btnLarge">
+            Publish Listing
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/community.js"></script>
+  </body>
+</html>

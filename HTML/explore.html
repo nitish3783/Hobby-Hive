@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Hobbies | Hobby Hive</title>
+    <link rel="stylesheet" href="../CSS/explore.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navBar">
+      <div class="navContainer">
+        <div class="logo">
+          <a href="index.html">
+            <i class="fas fa-hive"></i>
+            <span>Hobby Hive</span>
+          </a>
+        </div>
+
+        <div class="navLinks" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="explore.html" class="active">Explore</a>
+          <a href="categories.html">Categories</a>
+          <a href="community.html">Community</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">About</a>
+
+          <!-- Mobile Auth Buttons (Hidden on desktop/tablet) -->
+          <div class="mobileAuthButtons" id="mobileAuthButtons">
+            <a href="login.html" class="btnSecondary btnMobileAuth">Login</a>
+            <a href="signup.html" class="btnPrimary btnMobileAuth">Sign Up</a>
+          </div>
+        </div>
+
+        <div class="navActions">
+          <a href="login.html" class="btnSecondary desktopAuth">Login</a>
+          <a href="signup.html" class="btnPrimary desktopAuth">Sign Up</a>
+          <button class="menuToggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Section 1: Explore Hero Section -->
+    <section class="exploreHero">
+      <div class="container">
+        <h1>Discover Your Next Passion</h1>
+        <p>
+          Explore hundreds of hobbies with detailed guides, tutorials, and
+          community support
+        </p>
+
+        <!-- Search and Filters -->
+        <div class="exploreFilters">
+          <div class="searchBox">
+            <i class="fas fa-search"></i>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search hobbies, skills, or categories..."
+            />
+          </div>
+
+          <div class="filterGroup">
+            <select id="categoryFilter" class="filterSelect">
+              <option value="all">All Categories</option>
+              <option value="crafts">Arts & Crafts</option>
+              <option value="diy">DIY & Home</option>
+              <option value="games">Games & Puzzles</option>
+              <option value="music">Music & Performing</option>
+              <option value="photography">Photography & Video</option>
+              <option value="cooking">Cooking & Baking</option>
+              <option value="fitness">Fitness & Wellness</option>
+              <option value="technology">Technology & Gaming</option>
+            </select>
+
+            <select id="sortFilter" class="filterSelect">
+              <option value="popular">Most Popular</option>
+              <option value="newest">Newest First</option>
+              <option value="easy">Beginner Friendly</option>
+              <option value="trending">Trending Now</option>
+            </select>
+          </div>
+        </div>
+
+
+      </div>
+    </section>
+
+    <!-- Section 2: Featured Hobbies Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="sectionHeader">
+          <h2 class="sectionTitle">Featured Hobbies</h2>
+          <p class="sectionSubtitle">
+            Handpicked recommendations to get you started
+          </p>
+          <div class="sectionTabs">
+            <button class="tabBtn active" data-category="all">All</button>
+            <button class="tabBtn" data-category="beginner">Beginner</button>
+            <button class="tabBtn" data-category="trending">Trending</button>
+            <button class="tabBtn" data-category="free">Free</button>
+          </div>
+        </div>
+
+        <div class="hobbyGrid" id="hobbyGrid">
+          <!-- Hobby Card 1 -->
+          <div class="hobbyCard" data-category="beginner trending">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Pottery"
+              />
+              <div class="hobbyBadge">
+                <span class="badge trending"
+                  ><i class="fas fa-fire"></i> Trending</span
+                >
+                <span class="badge free">Free</span>
+              </div>
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Arts & Crafts</span>
+              <h3>Pottery Making</h3>
+              <p>
+                Learn wheel throwing and hand-building techniques to create
+                beautiful ceramic pieces from scratch.
+              </p>
+              <div class="hobbyMeta">
+                <span class="learnerCount"
+                  ><i class="fas fa-user-friends"></i> 1.2k active
+                  learners</span
+                >
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyRating">
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                  <span>4.7 (324 reviews)</span>
+                </div>
+              </div>
+              <div class="hobbyActions">
+                <a href="pottery-making.html" class="btnSmall"
+                  >Start Learning</a
+                >
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="pottery"
+                  data-title="Pottery Making"
+                >
+                  <i class="far fa-heart"></i> Save
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hobby Card 2 -->
+          <div class="hobbyCard" data-category="beginner free">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Gardening"
+              />
+              <div class="hobbyBadge">
+                <span class="badge eco"
+                  ><i class="fas fa-leaf"></i> Eco-Friendly</span
+                >
+              </div>
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">DIY & Home</span>
+              <h3>Urban Gardening</h3>
+              <p>
+                Grow your own food in small spaces with sustainable urban
+                gardening techniques.
+              </p>
+              <div class="hobbyMeta">
+                <span class="learnerCount"
+                  ><i class="fas fa-user-friends"></i> 850 active learners</span
+                >
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyRating">
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="far fa-star"></i>
+                  <span>4.2 (198 reviews)</span>
+                </div>
+              </div>
+              <div class="hobbyActions">
+                <a href="urban-gardening.html" class="btnSmall"
+                  >Start Learning</a
+                >
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="gardening"
+                  data-title="Urban Gardening"
+                >
+                  <i class="far fa-heart"></i> Save
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hobby Card 3 -->
+          <div class="hobbyCard" data-category="trending">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Gaming"
+              />
+              <div class="hobbyBadge">
+                <span class="badge trending"
+                  ><i class="fas fa-fire"></i> Trending</span
+                >
+              </div>
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Games & Puzzles</span>
+              <h3>Tabletop RPGs</h3>
+              <p>
+                Create immersive adventures and stories with friends using
+                tabletop role-playing games.
+              </p>
+              <div class="hobbyMeta">
+                <span class="learnerCount"
+                  ><i class="fas fa-user-friends"></i> 2.1k active
+                  learners</span
+                >
+                <span class="difficulty medium">Intermediate</span>
+              </div>
+              <div class="hobbyRating">
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <span>5.0 (512 reviews)</span>
+                </div>
+              </div>
+              <div class="hobbyActions">
+                <a href="tabletop-rpgs.html" class="btnSmall">Start Learning</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="rpg"
+                  data-title="Tabletop RPGs"
+                >
+                  <i class="far fa-heart"></i> Save
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hobby Card 4 -->
+          <div class="hobbyCard" data-category="beginner free">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Guitar"
+              />
+              <div class="hobbyBadge">
+                <span class="badge popular"
+                  ><i class="fas fa-bolt"></i> Popular</span
+                >
+              </div>
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Music & Performing</span>
+              <h3>Guitar for Beginners</h3>
+              <p>
+                Learn chords, strumming patterns, and play your first song in
+                just 30 days.
+              </p>
+              <div class="hobbyMeta">
+                <span class="learnerCount"
+                  ><i class="fas fa-user-friends"></i> 3.4k active
+                  learners</span
+                >
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyRating">
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                  <span>4.8 (892 reviews)</span>
+                </div>
+              </div>
+              <div class="hobbyActions">
+                <a href="guitar-guide.html" class="btnSmall">Start Learning</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="guitar"
+                  data-title="Guitar for Beginners"
+                >
+                  <i class="far fa-heart"></i> Save
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hobby Card 5 -->
+          <div class="hobbyCard" data-category="trending">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Photography"
+              />
+              <div class="hobbyBadge">
+                <span class="badge new"
+                  ><i class="fas fa-certificate"></i> New</span
+                >
+              </div>
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Photography & Video</span>
+              <h3>Portrait Photography</h3>
+              <p>
+                Master lighting, composition, and editing techniques for
+                stunning portrait photography.
+              </p>
+              <div class="hobbyMeta">
+                <span class="learnerCount"
+                  ><i class="fas fa-user-friends"></i> 1.8k active
+                  learners</span
+                >
+                <span class="difficulty medium">Intermediate</span>
+              </div>
+              <div class="hobbyRating">
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="far fa-star"></i>
+                  <span>4.3 (267 reviews)</span>
+                </div>
+              </div>
+              <div class="hobbyActions">
+                <a href="portrait-photography.html" class="btnSmall"
+                  >Start Learning</a
+                >
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="photography"
+                  data-title="Portrait Photography"
+                >
+                  <i class="far fa-heart"></i> Save
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hobby Card 6 -->
+          <div class="hobbyCard" data-category="free">
+            <div class="hobbyImage">
+              <img
+                src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Travel"
+              />
+              <div class="hobbyBadge">
+                <span class="badge free">Free</span>
+              </div>
+            </div>
+            <div class="hobbyContent">
+              <span class="hobbyCategory">Lifestyle</span>
+              <h3>Budget Travel Planning</h3>
+              <p>
+                Plan amazing trips around the world without breaking the bank
+                with smart budgeting tips.
+              </p>
+              <div class="hobbyMeta">
+                <span class="learnerCount"
+                  ><i class="fas fa-user-friends"></i> 2.5k active
+                  learners</span
+                >
+                <span class="difficulty easy">Beginner</span>
+              </div>
+              <div class="hobbyRating">
+                <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                  <span>4.6 (421 reviews)</span>
+                </div>
+              </div>
+              <div class="hobbyActions">
+                <a href="budget-travel.html" class="btnSmall">Start Learning</a>
+                <button
+                  class="btnSmall btnSecondary addToFav"
+                  data-id="travel"
+                  data-title="Budget Travel Planning"
+                >
+                  <i class="far fa-heart"></i> Save
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+          <button class="paginationBtn" disabled>
+            <i class="fas fa-chevron-left"></i> Previous
+          </button>
+          <div class="pageNumbers">
+            <span class="pageActive">1</span>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <span>...</span>
+            <a href="#">8</a>
+          </div>
+          <button class="paginationBtn">
+            Next <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: How It Works -->
+    <section class="section processSection">
+      <div class="container">
+        <h2 class="sectionTitle">Start Your Hobby Journey in 3 Easy Steps</h2>
+        <p class="sectionSubtitle">
+          Join thousands who have discovered their passions with Hobby Hive
+        </p>
+
+        <div class="processSteps">
+          <div class="processStep">
+            <div class="stepNumber">01</div>
+            <div class="stepIcon">
+              <i class="fas fa-search"></i>
+            </div>
+            <h3>Discover</h3>
+            <p>
+              Browse our extensive collection of hobbies and find one that
+              sparks your interest
+            </p>
+          </div>
+
+          <div class="processStep">
+            <div class="stepNumber">02</div>
+            <div class="stepIcon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3>Learn</h3>
+            <p>
+              Follow step-by-step tutorials and learn at your own pace with
+              expert guidance
+            </p>
+          </div>
+
+          <div class="processStep">
+            <div class="stepNumber">03</div>
+            <div class="stepIcon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Connect</h3>
+            <p>
+              Join our community, share progress, and get feedback from fellow
+              hobbyists
+            </p>
+          </div>
+        </div>
+
+        <div class="processStats">
+          <div class="processStat">
+            <i class="fas fa-play-circle"></i>
+            <h4>1,200+</h4>
+            <p>Video Tutorials</p>
+          </div>
+          <div class="processStat">
+            <i class="fas fa-user-tie"></i>
+            <h4>150+</h4>
+            <p>Expert Instructors</p>
+          </div>
+          <div class="processStat">
+            <i class="fas fa-chart-line"></i>
+            <h4>98%</h4>
+            <p>Success Rate</p>
+          </div>
+          <div class="processStat">
+            <i class="fas fa-comments"></i>
+            <h4>24/7</h4>
+            <p>Community Support</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Trending Now -->
+    <section class="section trendingSection">
+      <div class="container">
+        <div class="sectionHeader">
+          <h2 class="sectionTitle">Trending Now</h2>
+          <p class="sectionSubtitle">
+            See what hobbies are gaining popularity this month
+          </p>
+        </div>
+
+        <div class="trendingGrid">
+          <div class="trendingCard">
+            <div class="trendingRank">
+              <span class="rankNumber">1</span>
+              <span class="trendIndicator up"
+                ><i class="fas fa-arrow-up"></i> 42%</span
+              >
+            </div>
+            <div class="trendingContent">
+              <h3>Indoor Plant Care</h3>
+              <p>
+                Learn to care for and propagate houseplants with our
+                comprehensive guides
+              </p>
+              <div class="trendingMeta">
+                <span><i class="fas fa-user-friends"></i> 3,240 learners</span>
+                <span><i class="far fa-clock"></i> Beginner Friendly</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="trendingCard">
+            <div class="trendingRank">
+              <span class="rankNumber">2</span>
+              <span class="trendIndicator up"
+                ><i class="fas fa-arrow-up"></i> 38%</span
+              >
+            </div>
+            <div class="trendingContent">
+              <h3>Sourdough Baking</h3>
+              <p>
+                Master the art of sourdough bread making from starter to perfect
+                loaf
+              </p>
+              <div class="trendingMeta">
+                <span><i class="fas fa-user-friends"></i> 2,870 learners</span>
+                <span><i class="far fa-clock"></i> Intermediate</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="trendingCard">
+            <div class="trendingRank">
+              <span class="rankNumber">3</span>
+              <span class="trendIndicator up"
+                ><i class="fas fa-arrow-up"></i> 35%</span
+              >
+            </div>
+            <div class="trendingContent">
+              <h3>Digital Art & Procreate</h3>
+              <p>
+                Create stunning digital art using Procreate and other digital
+                tools
+              </p>
+              <div class="trendingMeta">
+                <span><i class="fas fa-user-friends"></i> 4,120 learners</span>
+                <span><i class="far fa-clock"></i> All Levels</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="trendingCard">
+            <div class="trendingRank">
+              <span class="rankNumber">4</span>
+              <span class="trendIndicator up"
+                ><i class="fas fa-arrow-up"></i> 28%</span
+              >
+            </div>
+            <div class="trendingContent">
+              <h3>Mindfulness Meditation</h3>
+              <p>
+                Develop a daily meditation practice for stress relief and mental
+                clarity
+              </p>
+              <div class="trendingMeta">
+                <span><i class="fas fa-user-friends"></i> 5,630 learners</span>
+                <span><i class="far fa-clock"></i> Beginner</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Beginner's Corner -->
+    <section class="section beginnersSection bgLight">
+      <div class="container">
+        <div class="sectionHeader">
+          <h2 class="sectionTitle">Beginner's Corner</h2>
+          <p class="sectionSubtitle">
+            Perfect starting points for new hobbyists
+          </p>
+        </div>
+
+        <div class="beginnersGrid">
+          <div class="beginnerCard">
+            <div class="beginnerIcon">
+              <i class="fas fa-seedling"></i>
+            </div>
+            <h3>Easy to Start</h3>
+            <p>Hobbies with minimal equipment and low initial investment</p>
+            <ul class="beginnerList">
+              <li>
+                <i class="fas fa-check"></i> Journaling & Creative Writing
+              </li>
+              <li><i class="fas fa-check"></i> Basic Sketching & Doodling</li>
+              <li><i class="fas fa-check"></i> Container Gardening</li>
+              <li><i class="fas fa-check"></i> Basic Yoga & Stretching</li>
+            </ul>
+            <a href="#" class="btnSmall">View All Easy Hobbies</a>
+          </div>
+
+          <div class="beginnerCard">
+            <div class="beginnerIcon">
+              <i class="fas fa-coins"></i>
+            </div>
+            <h3>Low Cost</h3>
+            <p>Enjoyable hobbies that won't break the bank</p>
+            <ul class="beginnerList">
+              <li><i class="fas fa-check"></i> Hiking & Nature Walks</li>
+              <li><i class="fas fa-check"></i> Public Library Resources</li>
+              <li><i class="fas fa-check"></i> Free Online Courses</li>
+              <li><i class="fas fa-check"></i> Community Center Classes</li>
+            </ul>
+            <a href="#" class="btnSmall">View Budget-Friendly Hobbies</a>
+          </div>
+
+          <div class="beginnerCard">
+            <div class="beginnerIcon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <h3>Time Flexible</h3>
+            <p>Hobbies you can enjoy in short time periods</p>
+            <ul class="beginnerList">
+              <li><i class="fas fa-check"></i> 10-Minute Meditation</li>
+              <li><i class="fas fa-check"></i> Quick Recipe Cooking</li>
+              <li><i class="fas fa-check"></i> Mobile Photography</li>
+              <li><i class="fas fa-check"></i> Puzzle Solving</li>
+            </ul>
+            <a href="#" class="btnSmall">View Time-Friendly Hobbies</a>
+          </div>
+        </div>
+
+        <div class="beginnerTip">
+          <div class="tipIcon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <div class="tipContent">
+            <h4>Pro Tip for Beginners</h4>
+            <p>
+              Start with just 15 minutes a day. Consistency is more important
+              than duration when beginning a new hobby. Track your progress in
+              our community journal feature!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Expert Instructors -->
+    <section class="section expertsSection">
+      <div class="container">
+        <h2 class="sectionTitle">Learn from Experts</h2>
+        <p class="sectionSubtitle">
+          Our instructors are passionate professionals ready to guide you
+        </p>
+
+        <div class="expertsGrid">
+          <div class="expertCard">
+            <img
+              src="https://images.pexels.com/photos/7567426/pexels-photo-7567426.jpeg"
+              alt="Kundan Riyaz"
+            />
+            <div class="expertBadge">
+              <i class="fas fa-award"></i> Top Instructor
+            </div>
+            <h4>Kundan Riyaz</h4>
+            <span class="expertTitle">Ceramics Artist</span>
+            <p>20+ years experience, 5,000+ students taught</p>
+            <div class="expertStats">
+              <span><i class="fas fa-star"></i> 4.9 Rating</span>
+              <span><i class="fas fa-play-circle"></i> 48 Courses</span>
+            </div>
+            <a href="#" class="expertLink"
+              >View Courses <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+
+          <div class="expertCard">
+            <img
+              src="https://t3.ftcdn.net/jpg/04/19/87/70/240_F_419877008_xsUapa4MzlUeTr4gpTEg4c11MDhVyFsl.jpg"
+              alt="Varun Jain"
+            />
+            <div class="expertBadge">
+              <i class="fas fa-guitar"></i> Music Pro
+            </div>
+            <h4>Varun Jain</h4>
+            <span class="expertTitle">Guitar Virtuoso</span>
+            <p>Professional musician and music educator</p>
+            <div class="expertStats">
+              <span><i class="fas fa-star"></i> 4.8 Rating</span>
+              <span><i class="fas fa-play-circle"></i> 32 Courses</span>
+            </div>
+            <a href="#" class="expertLink"
+              >View Courses <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+
+          <div class="expertCard">
+            <img
+              src="https://images.pexels.com/photos/8872793/pexels-photo-8872793.jpeg"
+              alt="Smiriti Bhattarai"
+            />
+            <div class="expertBadge">
+              <i class="fas fa-camera"></i> Photography Pro
+            </div>
+            <h4>Smiriti Bhattarai</h4>
+            <span class="expertTitle">Professional Photographer</span>
+            <p>Published in National Geographic, 15+ years experience</p>
+            <div class="expertStats">
+              <span><i class="fas fa-star"></i> 4.9 Rating</span>
+              <span><i class="fas fa-play-circle"></i> 41 Courses</span>
+            </div>
+            <a href="#" class="expertLink"
+              >View Courses <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+
+          <div class="expertCard">
+            <img
+              src="https://t4.ftcdn.net/jpg/04/87/27/93/240_F_487279378_aciXZckp0yHpXGF2tzSN2jx9vvLdMF8w.jpg"
+              alt="James Bhatta"
+            />
+            <div class="expertBadge">
+              <i class="fas fa-chess"></i> Game Master
+            </div>
+            <h4>James Bhatta</h4>
+            <span class="expertTitle">Game Designer</span>
+            <p>Tabletop RPG creator and community leader</p>
+            <div class="expertStats">
+              <span><i class="fas fa-star"></i> 4.7 Rating</span>
+              <span><i class="fas fa-play-circle"></i> 28 Courses</span>
+            </div>
+            <a href="#" class="expertLink"
+              >View Courses <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="centerBtn">
+          <a href="community.html#instructors" class="btnSecondary"
+            >Meet All Instructors</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Upcoming Events -->
+    <section class="section eventsSection">
+      <div class="container">
+        <h2 class="sectionTitle">Upcoming Community Events</h2>
+        <p class="sectionSubtitle">
+          Join workshops, meetups, and virtual events with fellow hobbyists
+        </p>
+
+        <div class="eventsGrid">
+          <div class="eventCard">
+            <div class="eventDate">
+              <span class="eventDay">25</span>
+              <span class="eventMonth">May</span>
+            </div>
+            <div class="eventContent">
+              <span class="eventType online">Online Workshop</span>
+              <h3>Beginner's Pottery Class</h3>
+              <p>
+                Learn basic pottery techniques from expert ceramicist Maria
+                Rodriguez. All materials list provided.
+              </p>
+              <div class="eventMeta">
+                <span><i class="far fa-clock"></i> 2:00 PM - 4:00 PM EST</span>
+                <span><i class="fas fa-users"></i> 12 spots left</span>
+              </div>
+              <div class="eventPrice">
+                <span class="priceFree">Free</span>
+                <span class="priceOriginal">$49 value</span>
+              </div>
+              <a href="#" class="btnSmall">Register Now</a>
+            </div>
+          </div>
+
+          <div class="eventCard">
+            <div class="eventDate">
+              <span class="eventDay">28</span>
+              <span class="eventMonth">May</span>
+            </div>
+            <div class="eventContent">
+              <span class="eventType inperson">In-Person Meetup</span>
+              <h3>Urban Gardening Tour</h3>
+              <p>
+                Join fellow gardening enthusiasts for a tour of innovative urban
+                gardens in the city.
+              </p>
+              <div class="eventMeta">
+                <span><i class="far fa-clock"></i> 10:00 AM - 1:00 PM EST</span>
+                <span><i class="fas fa-users"></i> 8 spots left</span>
+              </div>
+              <div class="eventPrice">
+                <span class="priceMember">$15 for members</span>
+                <span class="priceOriginal">$30 regular</span>
+              </div>
+              <a href="#" class="btnSmall">Join Event</a>
+            </div>
+          </div>
+
+          <div class="eventCard">
+            <div class="eventDate">
+              <span class="eventDay">01</span>
+              <span class="eventMonth">Jun</span>
+            </div>
+            <div class="eventContent">
+              <span class="eventType online">Virtual Workshop</span>
+              <h3>Digital Photography Basics</h3>
+              <p>
+                Master your camera settings and composition techniques in this
+                beginner-friendly session.
+              </p>
+              <div class="eventMeta">
+                <span><i class="far fa-clock"></i> 6:00 PM - 8:00 PM EST</span>
+                <span><i class="fas fa-users"></i> Unlimited spots</span>
+              </div>
+              <div class="eventPrice">
+                <span class="priceFree">Free</span>
+              </div>
+              <a href="#" class="btnSmall">Register Free</a>
+            </div>
+          </div>
+
+          <div class="eventCard">
+            <div class="eventDate">
+              <span class="eventDay">05</span>
+              <span class="eventMonth">Jun</span>
+            </div>
+            <div class="eventContent">
+              <span class="eventType challenge">30-Day Challenge</span>
+              <h3>Learn Guitar in 30 Days</h3>
+              <p>
+                Join our community challenge to learn basic chords and play your
+                first song in one month.
+              </p>
+              <div class="eventMeta">
+                <span><i class="far fa-clock"></i> Starts June 5</span>
+                <span><i class="fas fa-users"></i> 156 participants</span>
+              </div>
+              <div class="eventPrice">
+                <span class="priceFree">Free to join</span>
+              </div>
+              <a href="#" class="btnSmall">Join Challenge</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="eventsCalendar">
+          <h4><i class="fas fa-calendar-alt"></i> View Full Events Calendar</h4>
+          <p>Browse all upcoming events, workshops, and community meetups</p>
+          <a href="community.html" class="btnSecondary">View All Events</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Call to Action -->
+    <section class="section ctaSection">
+      <div class="container">
+        <div class="ctaContent">
+          <h2>Ready to Discover Your Next Passion?</h2>
+          <p>
+            Join our community of 50,000+ hobbyists and start your journey
+            today. No experience needed!
+          </p>
+          <div class="ctaButtons">
+            <a href="signup.html" class="btnPrimary">Start Free Trial</a>
+            <a href="categories.html" class="btnSecondary"
+              >Browse All Hobbies</a
+            >
+          </div>
+          <div class="ctaFeatures">
+            <span><i class="fas fa-check"></i> 7-day free trial</span>
+            <span><i class="fas fa-check"></i> Cancel anytime</span>
+            <span><i class="fas fa-check"></i> Access to all content</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footerGrid">
+          <div class="footerCol">
+            <div class="footerLogo">
+              <i class="fas fa-hive"></i>
+              <span>Hobby Hive</span>
+            </div>
+            <p>
+              Discover, learn, and share your passions with a community of
+              like-minded hobbyists. Start your journey today!
+            </p>
+            <div class="socialLinks">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footerCol">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="explore.html">All Hobbies</a></li>
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="community.html">Community</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="about.html#contact">Contact Support</a></li>
+              <li><a href="faq.html">FAQ & Help Center</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+             <h3>Newsletter</h3>
+            <p>Get weekly hobby inspiration and tips.</p>
+            <form class="newsletterForm">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit" class="btnPrimary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <p>
+            &copy; 2023 Hobby Hive. CT053-3-1 FDD Group Project. All rights
+            reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/explore.js"></script>
+  </body>
+</html>

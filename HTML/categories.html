@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Categories | Hobby Hive</title>
+    <link rel="stylesheet" href="../CSS/categories.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navBar">
+      <div class="navContainer">
+        <div class="logo">
+          <a href="index.html">
+            <i class="fas fa-hive"></i>
+            <span>Hobby Hive</span>
+          </a>
+        </div>
+
+        <div class="navLinks" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="explore.html">Explore</a>
+          <a href="categories.html" class="active">Categories</a>
+          <a href="community.html">Community</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">About</a>
+
+          <!-- Mobile Auth Buttons -->
+          <div class="mobileAuthButtons" id="mobileAuthButtons">
+            <a href="login.html" class="btnSecondary btnMobileAuth">Login</a>
+            <a href="signup.html" class="btnPrimary btnMobileAuth">Sign Up</a>
+          </div>
+        </div>
+
+        <div class="navActions">
+          <a href="login.html" class="btnSecondary desktopAuth">Login</a>
+          <a href="signup.html" class="btnPrimary desktopAuth">Sign Up</a>
+          <button class="menuToggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SECTION 1: Categories Hero -->
+    <section class="exploreHero">
+      <div class="container">
+        <h1>Browse by Category</h1>
+        <p>Find your passion in our curated collection of hobby categories</p>
+
+        <div class="searchContainer">
+          <div class="searchBox">
+            <i class="fas fa-search"></i>
+            <input
+              type="text"
+              id="categorySearch"
+              placeholder="Search for hobbies..."
+            />
+            <button class="btnPrimary" id="searchBtn">Search</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Category Stats -->
+    <section class="section">
+      <div class="container">
+        <div class="statsGrid">
+          <div class="statCard">
+            <i class="fas fa-layer-group"></i>
+            <div>
+              <h3>24</h3>
+              <p>Categories</p>
+            </div>
+          </div>
+
+          <div class="statCard">
+            <i class="fas fa-puzzle-piece"></i>
+            <div>
+              <h3>356</h3>
+              <p>Hobbies</p>
+            </div>
+          </div>
+
+          <div class="statCard">
+            <i class="fas fa-users"></i>
+            <div>
+              <h3>12k+</h3>
+              <p>Active Learners</p>
+            </div>
+          </div>
+
+          <div class="statCard">
+            <i class="fas fa-chart-line"></i>
+            <div>
+              <h3>42%</h3>
+              <p>Monthly Growth</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Main Categories Grid -->
+    <section class="section bgLight">
+      <div class="container">
+        <h2 class="sectionTitle">All Categories</h2>
+        <p class="sectionSubtitle">
+          Click on a category to explore related hobbies
+        </p>
+
+        <div class="categoryGrid">
+          <div class="categoryCard" data-category="crafts">
+            <div class="categoryIcon">
+              <i class="fas fa-paint-brush"></i>
+            </div>
+            <h3>Crafts</h3>
+            <p>Painting, pottery, knitting, sewing, and creative arts</p>
+            <a href="craft.html">
+              <button class="btnSmall exploreFeatured">Explore Now</button>
+            </a>
+            <div class="categoryTrend">
+              <i class="fas fa-fire"></i> Trending
+            </div>
+          </div>
+
+          <div class="categoryCard" data-category="diy">
+            <div class="categoryIcon">
+              <i class="fas fa-tools"></i>
+            </div>
+            <h3>DIY</h3>
+            <p>Home projects, repairs, woodworking, and creations</p>
+            <a href="diy.html">
+              <button class="btnSmall exploreFeatured">Explore Now</button>
+            </a>
+            <div class="categoryTrend">
+              <i class="fas fa-chart-line"></i> +18%
+            </div>
+          </div>
+
+          <div class="categoryCard" data-category="games">
+            <div class="categoryIcon">
+              <i class="fas fa-gamepad"></i>
+            </div>
+            <h3>Games</h3>
+            <p>Board games, video games, puzzles, and strategy</p>
+            <a href="games.html">
+              <button class="btnSmall exploreFeatured">Explore Now</button>
+            </a>
+            <div class="categoryTrend">
+              <i class="fas fa-users"></i> Popular
+            </div>
+          </div>
+
+          <div class="categoryCard" data-category="music">
+            <div class="categoryIcon">
+              <i class="fas fa-music"></i>
+            </div>
+            <h3>Music</h3>
+            <p>Instruments, singing, production, and theory</p>
+            <a href="music.html">
+              <button class="btnSmall exploreFeatured">Explore Now</button>
+            </a>
+          </div>
+
+          <div class="categoryCard" data-category="photography">
+            <div class="categoryIcon">
+              <i class="fas fa-camera"></i>
+            </div>
+            <h3>Photography</h3>
+            <p>Digital, film, editing, and composition techniques</p>
+            <a href="photography.html">
+              <button class="btnSmall exploreFeatured">Explore Now</button>
+            </a>
+            <div class="categoryTrend"><i class="fas fa-star"></i> New</div>
+          </div>
+
+          <div class="categoryCard" data-category="travel">
+            <div class="categoryIcon">
+              <i class="fas fa-plane"></i>
+            </div>
+            <h3>Travel</h3>
+            <p>Destinations, planning, hiking, and adventures</p>
+            <a href="travel.html">
+              <button class="btnSmall exploreFeatured">Explore Now</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Featured Categories -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">Featured Categories</h2>
+        <p class="sectionSubtitle">Most popular categories this month</p>
+
+        <div class="featuredCategories">
+          <div class="featuredCard">
+            <div class="featuredIcon">
+              <i class="fas fa-seedling"></i>
+            </div>
+            <div class="featuredContent">
+              <h3>Urban Gardening</h3>
+              <p>
+                Fastest growing category with 42% increase in learners this
+                month
+              </p>
+              <div class="featuredStats">
+                <span><i class="fas fa-users"></i> 2,300 learners</span>
+                <span><i class="fas fa-chart-line"></i> +42% growth</span>
+              </div>
+              <a href="urban-gardening.html">
+                <button class="btnSmall exploreFeatured">Explore Now</button>
+              </a>
+            </div>
+          </div>
+
+          <div class="featuredCard">
+            <div class="featuredIcon">
+              <i class="fas fa-palette"></i>
+            </div>
+            <div class="featuredContent">
+              <h3>Digital Art</h3>
+              <p>Creative category with highest community engagement</p>
+              <div class="featuredStats">
+                <span><i class="fas fa-users"></i> 3,100 learners</span>
+                <span><i class="fas fa-heart"></i> 85% satisfaction</span>
+              </div>
+              <a href="diy.html">
+                <button class="btnSmall exploreFeatured">Explore Now</button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Category Filters -->
+    <section class="section bgLight">
+      <div class="container">
+        <h2 class="sectionTitle">Filter by Interest</h2>
+        <p class="sectionSubtitle">
+          Find categories that match your preferences
+        </p>
+
+        <div class="filterGrid">
+          <div class="filterCard" data-filter="beginner">
+            <i class="fas fa-seedling"></i>
+            <h4>Beginner Friendly</h4>
+            <p>Easy to start, low cost</p>
+            <span class="filterCount">18 categories</span>
+          </div>
+
+          <div class="filterCard" data-filter="social">
+            <i class="fas fa-users"></i>
+            <h4>Social & Group</h4>
+            <p>Great for making friends</p>
+            <span class="filterCount">22 categories</span>
+          </div>
+
+          <div class="filterCard" data-filter="creative">
+            <i class="fas fa-lightbulb"></i>
+            <h4>Creative</h4>
+            <p>Express your creativity</p>
+            <span class="filterCount">16 categories</span>
+          </div>
+
+          <div class="filterCard" data-filter="active">
+            <i class="fas fa-running"></i>
+            <h4>Active & Outdoor</h4>
+            <p>Physical and outdoor activities</p>
+            <span class="filterCount">14 categories</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Category Comparison -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">Category Comparison</h2>
+        <p class="sectionSubtitle">Compare categories by key metrics</p>
+
+        <div class="comparisonTable">
+          <table>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Popularity</th>
+                <th>Difficulty</th>
+                <th>Avg. Cost</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="categoryName">
+                  <i class="fas fa-paint-brush"></i>
+                  <span>Crafts</span>
+                </td>
+                <td>
+                  <div class="popularityBar">
+                    <div class="popularityFill" style="width: 85%"></div>
+                  </div>
+                  <span>85%</span>
+                </td>
+                <td><span class="difficulty medium">Medium</span></td>
+                <td>$$</td>
+                <td><button class="btnSmall compareBtn">Compare</button></td>
+              </tr>
+              <tr>
+                <td class="categoryName">
+                  <i class="fas fa-camera"></i>
+                  <span>Photography</span>
+                </td>
+                <td>
+                  <div class="popularityBar">
+                    <div class="popularityFill" style="width: 88%"></div>
+                  </div>
+                  <span>88%</span>
+                </td>
+                <td><span class="difficulty medium">Medium</span></td>
+                <td>$$$</td>
+                <td><button class="btnSmall compareBtn">Compare</button></td>
+              </tr>
+              <tr>
+                <td class="categoryName">
+                  <i class="fas fa-gamepad"></i>
+                  <span>Games</span>
+                </td>
+                <td>
+                  <div class="popularityBar">
+                    <div class="popularityFill" style="width: 92%"></div>
+                  </div>
+                  <span>92%</span>
+                </td>
+                <td><span class="difficulty easy">Easy</span></td>
+                <td>$</td>
+                <td><button class="btnSmall compareBtn">Compare</button></td>
+              </tr>
+              <tr>
+                <td class="categoryName">
+                  <i class="fas fa-laptop-code"></i>
+                  <span>Technology</span>
+                </td>
+                <td>
+                  <div class="popularityBar">
+                    <div class="popularityFill" style="width: 82%"></div>
+                  </div>
+                  <span>82%</span>
+                </td>
+                <td><span class="difficulty hard">Hard</span></td>
+                <td>$$</td>
+                <td><button class="btnSmall compareBtn">Compare</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: Learning Paths -->
+    <section class="section bgLight">
+      <div class="container">
+        <h2 class="sectionTitle">Learning Paths</h2>
+        <p class="sectionSubtitle">
+          Structured learning journeys for each category
+        </p>
+
+        <div class="pathsGrid">
+          <div class="pathCard">
+            <div class="pathHeader">
+              <i class="fas fa-paint-brush"></i>
+              <h3>Crafts Path</h3>
+            </div>
+            <div class="pathSteps">
+              <div class="step completed">Beginner Basics</div>
+              <div class="step completed">Technique Mastery</div>
+              <div class="step active">Advanced Projects</div>
+              <div class="step">Expert Level</div>
+            </div>
+            <div class="pathProgress">
+              <div class="progressBar">
+                <div class="progressFill" style="width: 65%"></div>
+              </div>
+              <span>65% Complete</span>
+            </div>
+            <button class="btnSmall">Continue Path</button>
+          </div>
+
+          <div class="pathCard">
+            <div class="pathHeader">
+              <i class="fas fa-camera"></i>
+              <h3>Photography Path</h3>
+            </div>
+            <div class="pathSteps">
+              <div class="step completed">Camera Basics</div>
+              <div class="step active">Composition</div>
+              <div class="step">Lighting</div>
+              <div class="step">Professional</div>
+            </div>
+            <div class="pathProgress">
+              <div class="progressBar">
+                <div class="progressFill" style="width: 35%"></div>
+              </div>
+              <span>35% Complete</span>
+            </div>
+            <button class="btnSmall">Start Learning</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: Resources by Category -->
+    <section class="section">
+      <div class="container">
+        <h2 class="sectionTitle">Resources by Category</h2>
+        <p class="sectionSubtitle">
+          Essential tools and guides for each category
+        </p>
+
+        <div class="resourcesTabs">
+          <button class="resourceTab active" data-tab="tools">Tools</button>
+          <button class="resourceTab" data-tab="guides">Guides</button>
+          <button class="resourceTab" data-tab="communities">
+            Communities
+          </button>
+        </div>
+
+        <div class="resourcesContent">
+          <div class="resourceGrid active" id="toolsTab">
+            <div class="resourceItem">
+              <i class="fas fa-toolbox"></i>
+              <h4>Basic Craft Kit</h4>
+              <p>Essential tools for crafting beginners</p>
+              <span class="resourceCat">Crafts</span>
+            </div>
+
+            <div class="resourceItem">
+              <i class="fas fa-hammer"></i>
+              <h4>DIY Starter Set</h4>
+              <p>Must-have tools for home projects</p>
+              <span class="resourceCat">DIY</span>
+            </div>
+
+            <div class="resourceItem">
+              <i class="fas fa-camera-retro"></i>
+              <h4>Camera Gear Guide</h4>
+              <p>Recommended photography equipment</p>
+              <span class="resourceCat">Photography</span>
+            </div>
+          </div>
+
+          <div class="resourceGrid" id="guidesTab">
+            <div class="resourceItem">
+              <i class="fas fa-book-open"></i>
+              <h4>Pottery Guide</h4>
+              <p>Step-by-step pottery techniques</p>
+              <span class="resourceCat">Crafts</span>
+            </div>
+
+            <div class="resourceItem">
+              <i class="fas fa-home"></i>
+              <h4>Home Repair Basics</h4>
+              <p>Essential DIY repair skills</p>
+              <span class="resourceCat">DIY</span>
+            </div>
+
+            <div class="resourceItem">
+              <i class="fas fa-music"></i>
+              <h4>Music Theory</h4>
+              <p>Beginner's guide to music theory</p>
+              <span class="resourceCat">Music</span>
+            </div>
+          </div>
+
+          <div class="resourceGrid" id="communitiesTab">
+            <div class="resourceItem">
+              <i class="fas fa-users"></i>
+              <h4>Crafters Community</h4>
+              <p>Connect with craft enthusiasts</p>
+              <span class="resourceCat">Crafts</span>
+            </div>
+
+            <div class="resourceItem">
+              <i class="fas fa-comments"></i>
+              <h4>DIY Forum</h4>
+              <p>Share projects and get advice</p>
+              <span class="resourceCat">DIY</span>
+            </div>
+
+            <div class="resourceItem">
+              <i class="fas fa-camera"></i>
+              <h4>Photo Club</h4>
+              <p>Global photography community</p>
+              <span class="resourceCat">Photography</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footerGrid">
+          <div class="footerCol">
+            <div class="footerLogo">
+              <i class="fas fa-hive"></i>
+              <span>Hobby Hive</span>
+            </div>
+            <p>
+              Discover, learn, and share your passions with a community of
+              like-minded hobbyists.
+            </p>
+            <div class="socialLinks">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footerCol">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="explore.html">All Hobbies</a></li>
+              <li><a href="categories.html">Categories</a></li>
+              <li><a href="community.html">Community</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Support</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="about.html#contact">Contact</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footerCol">
+            <h3>Newsletter</h3>
+            <p>Get weekly hobby inspiration and tips.</p>
+            <form class="newsletterForm" id="newsletterForm">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit" class="btnPrimary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <p>
+            &copy; 2023 Hobby Hive. CT053-3-1 FDD Group Project. All rights
+            reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="../JS/script.js"></script>
+    <script src="../JS/categories.js"></script>
+  </body>
+</html>
